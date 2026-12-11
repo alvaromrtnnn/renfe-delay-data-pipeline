@@ -1,0 +1,374 @@
+﻿id_tren,nombre_material,velocidad_maxima,plazas,fabricante,potencia,tension,longitud,masa,id_captura,fecha_hora,electrificacion,fabricante_principal,serie
+15020,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+13086,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,1,,Desconocida,CAF,Serie 598
+18133,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+16070,Civia Serie 464,120,256.0,CAF/Alstom/Siemens,2200,3.000,98.8,172.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 464
+08163,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,1,,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+15786,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+14464,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 447
+08955,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,1,,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+12604,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+12607,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 470
+14467,Civia Serie 464,120,256.0,CAF/Alstom/Siemens,2200,3.000,98.8,172.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 464
+04190,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,1,,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+12685,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,1,,Desconocida,CAF,Serie 594
+18075,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 448
+08187,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,1,,Bitensión (25 kV / 3 kV),CAF,Serie 120
+15816,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 447
+08178,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,1,,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+05181,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,1,,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+08295,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,1,,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15017,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+05182,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,1,,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15659,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,1,,Desconocida,CAF,Serie 594
+13049,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+09172,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,1,,Bitensión (25 kV / 3 kV),CAF,Serie 121
+15872,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 447
+17132,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 446
+17133,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 446
+14544,Regional Serie 592 (antes MD),120,180.0,Macosa/MTM,652,No especificada,65.46,103.0,1,,Desconocida,Macosa,Serie 592
+12488,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,1,,Desconocida,CAF,Serie 594
+15874,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+12690,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,1,,Desconocida,CAF,Serie 594
+15045,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 470
+94581,Civia Serie 465,120,296.0,CAF/Alstom/Siemens,2200,3.000,100.15,194.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 465
+04988,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,1,,Bitensión (25 kV / 3 kV),CAF,Serie 121
+13944,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,1,,Desconocida,Stadler,Serie 599
+18322,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,1,,Desconocida,Stadler,Serie 599
+18043,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+04975,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,1,,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+13957,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,1,,Desconocida,Stadler,Serie 599
+15730,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,1,,Eléctrico 3 kV (convencional),CAF,Serie 449
+09183,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,1,,Bitensión (25 kV / 3 kV),CAF,Serie 121
+09182,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,1,,Bitensión (25 kV / 3 kV),CAF,Serie 121
+13083,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+00609,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 120
+18131,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+13089,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 598
+13240,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 446
+14450,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+18130,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 448
+00280,Serie 440,140,160.0,CAF/MACOSA,1160,3.000,80.16,150.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 440
+08168,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+08166,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 120
+12431,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+18027,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 470
+18023,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+08162,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 121
+08835,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+05162,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+12960,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 594
+15710,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+15038,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+05161,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+13014,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+05160,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+04786,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 121
+12538,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+03171,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03172,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+13906,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 598
+15642,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 594
+18003,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+13909,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 598
+34712,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 120
+04375,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+04254,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+03160,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+08575,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+08179,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+03163,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+14446,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+15016,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+15015,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 470
+18128,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+18212,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+17120,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 446
+04565,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+08764,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+04161,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+05890,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+09173,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 121
+15627,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+15868,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+17128,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 446
+18104,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 470
+17131,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 446
+15870,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 447
+18063,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+12484,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,2,2026-11-27 17:14:19,Desconocida,CAF,Serie 594
+18181,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+13219,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 446
+09167,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,2,2026-11-27 17:14:19,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+18904,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+09162,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 121
+15759,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+09160,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),CAF,Serie 121
+14547,Regional Serie 592 (antes MD),120,180.0,Macosa/MTM,652,No especificada,65.46,103.0,2,2026-11-27 17:14:19,Desconocida,Macosa,Serie 592
+18314,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+18035,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+95793,Civia Serie 465,120,296.0,CAF/Alstom/Siemens,2200,3.000,100.15,194.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 465
+15726,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,2,2026-11-27 17:14:19,Eléctrico 3 kV (convencional),CAF,Serie 449
+18316,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+04170,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,2,2026-11-27 17:14:19,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+14406,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,2,2026-11-27 17:14:19,Desconocida,Stadler,Serie 599
+18770,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+18012,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+15782,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+00606,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 120
+17161,Civia Serie 465,120,296.0,CAF/Alstom/Siemens,2200,3.000,100.15,194.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 465
+17041,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+05178,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+03150,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03151,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03152,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+01371,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+15700,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+05170,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+18777,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+00438,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 120
+03308,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+18021,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+13011,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+13010,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+17050,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+03305,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+05843,AVE Serie 102,330,334.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 102
+03143,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+08158,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+08159,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+03140,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03141,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+12608,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+08155,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+13015,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+08152,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+13013,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+12684,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,7,2026-12-04 16:02:02,Desconocida,CAF,Serie 594
+18029,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+18306,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+12600,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+17026,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+18076,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+18073,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+05750,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+08744,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+13907,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,7,2026-12-04 16:02:02,Desconocida,CAF,Serie 598
+01152,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+13905,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,7,2026-12-04 16:02:02,Desconocida,CAF,Serie 598
+04142,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+15007,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+09550,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+09153,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+35817,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+15009,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+18004,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+18126,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+18006,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+18127,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+15014,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+15011,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 448
+04257,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+05863,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+05742,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+00697,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+03161,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03162,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+09142,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+18129,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+18009,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+15812,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+18214,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+04969,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+13043,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+04325,Intercity Serie 730 (antes Alvia),250,262.0,Talgo/Bombardier,4800,25.000  / 3.000,186.0,384.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 730
+02149,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+09730,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+15626,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+18218,Serie 440,140,160.0,CAF/MACOSA,1160,3.000,80.16,150.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 440
+15866,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+13052,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,7,2026-12-04 16:02:02,Desconocida,CAF,Serie 598
+71853,Serie 524 (Apolo),80,101.0,MTM,530,Diésel-eléctrica,51.25,90.0,7,2026-12-04 16:02:02,Diésel,MTM,Serie 524
+04958,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+71852,Serie 524 (Apolo),80,101.0,MTM,530,Diésel-eléctrica,51.25,90.0,7,2026-12-04 16:02:02,Diésel,MTM,Serie 524
+96337,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+14022,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+17012,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+18061,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+09725,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+08359,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+18907,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+04151,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+01162,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+15918,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+14302,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+18905,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+15510,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 448
+15043,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+17221,Serie 440,140,160.0,CAF/MACOSA,1160,3.000,80.16,150.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 440
+04345,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+05951,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+03131,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+15609,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+05155,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+14518,Regional Serie 592 (antes MD),120,180.0,Macosa/MTM,652,No especificada,65.46,103.0,7,2026-12-04 16:02:02,Desconocida,Macosa,Serie 592
+05152,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+17907,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+03130,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+05153,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+12696,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,7,2026-12-04 16:02:02,Desconocida,CAF,Serie 594
+12455,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+09351,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 121
+17902,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+14476,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+14477,Regional Serie 592 (antes MD),120,180.0,Macosa/MTM,652,No especificada,65.46,103.0,7,2026-12-04 16:02:02,Desconocida,Macosa,Serie 592
+13942,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+15052,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 448
+71876,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,7,2026-12-04 16:02:02,Diésel,CAF,Serie 527
+71872,Serie 524 (Apolo),80,101.0,MTM,530,Diésel-eléctrica,51.25,90.0,7,2026-12-04 16:02:02,Diésel,MTM,Serie 524
+13032,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+00530,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),CAF,Serie 120
+18040,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 449
+01101,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+04334,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+03123,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+09742,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+34113,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+05140,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+05143,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,7,2026-12-04 16:02:02,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+05142,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,7,2026-12-04 16:02:02,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+14401,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+12100,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 470
+14003,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,7,2026-12-04 16:02:02,Eléctrico 3 kV (convencional),CAF,Serie 447
+14405,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,7,2026-12-04 16:02:02,Desconocida,Stadler,Serie 599
+18135,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 448
+18014,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+17200,Serie 440,140,160.0,CAF/MACOSA,1160,3.000,80.16,150.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 440
+18132,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+18134,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+15022,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+18096,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+08208,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+05217,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+03310,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+08203,Avant Serie 114,250,238.0,CAF/Alstom,4000,25.000,105.52,228.8,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),CAF,Serie 114
+03393,AVE Serie 102,330,334.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 102
+15788,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+12554,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+08206,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+05171,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15308,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+18779,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+13095,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+00437,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+16004,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+15035,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+03309,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+17056,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 448
+71891,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,9,2026-12-07 21:06:51,Diésel,CAF,Serie 527
+17052,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 448
+05200,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15039,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+08395,AVE Serie 102,330,334.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 102
+12441,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+04193,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+13019,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+13017,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+12687,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 594
+71803,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,9,2026-12-07 21:06:51,Diésel,CAF,Serie 527
+71823,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,9,2026-12-07 21:06:51,Diésel,CAF,Serie 527
+15882,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+18077,Civia Serie 464,120,256.0,CAF/Alstom/Siemens,2200,3.000,98.8,172.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 464
+18078,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+18079,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+08505,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+00622,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+00621,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+04267,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+00460,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+04140,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+13908,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+03173,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+05990,AVE Serie 100,300,347.0,Alstom,8800,25.000,200.15,392.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Alstom,Serie 100
+04384,AVE / Avlo Serie 106 (Talgo Avril),330,521.0,Talgo,8800,25.000  / 3.000,201.8,325.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 106
+18913,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+15886,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+13223,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 446
+71813,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,9,2026-12-07 21:06:51,Diésel,CAF,Serie 527
+13073,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+18005,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+71832,Serie 527,120,33.0,CAF/Sunsundegui,780,Diésel-hidráulica,35.0,67.0,9,2026-12-07 21:06:51,Diésel,CAF,Serie 527
+18083,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+00694,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+00297,Intercity Serie 730 (antes Alvia),250,262.0,Talgo/Bombardier,4800,25.000  / 3.000,186.0,384.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 730
+05903,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+03201,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+00610,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+08855,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15818,Civia Serie 465,120,296.0,CAF/Alstom/Siemens,2200,3.000,100.15,194.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 465
+14209,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+05183,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+14202,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+15653,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 594
+13910,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+18007,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+13911,Regional Serie 598 (antes MD),160,170.0,CAF,1050,No especificada,67.62,128.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 598
+15657,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+15019,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 448
+12590,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+18330,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+18055,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+15629,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+04167,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+15628,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+14016,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+17803,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+03191,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03192,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+71855,Serie 524 (Apolo),80,101.0,MTM,530,Diésel-eléctrica,51.25,90.0,9,2026-12-07 21:06:51,Diésel,MTM,Serie 524
+00757,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+18105,Serie 440,140,160.0,CAF/MACOSA,1160,3.000,80.16,150.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 440
+18065,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+01201,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+00632,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 121
+00192,Intercity Serie 730 (antes Alvia),250,262.0,Talgo/Bombardier,4800,25.000  / 3.000,186.0,384.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 730
+01161,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+35623,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+03182,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03183,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+09201,Avant Serie 121,250,282.0,CAF/Alstom,4000,25.000  / 3.000,107.36,251.3,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 121
+18909,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+12642,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 594
+03180,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+03181,AVE Serie 103,350,405.0,Siemens,8800,25.000,200.84,425.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Siemens,Serie 103
+08195,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+12646,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 594
+17139,Cercanías Serie 446,100,233.0,CAF,1160,3.000,78.0,154.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 446
+14304,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+18036,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+18037,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+18312,Regional Serie 594 (antes MD),160,144.0,CAF,1050,No especificada,44.41,82.0,9,2026-12-07 21:06:51,Desconocida,CAF,Serie 594
+15046,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+13021,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+08704,Avant Serie 104,250,237.0,CAF/Alstom,4000,25.000,107.1,221.5,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),CAF,Serie 104
+01192,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+05792,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+17505,Regional Serie 448 (antes MD),160,246.0,CAF,1880,3.000,79.87,166.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 448
+04181,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+16017,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+12459,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+71874,Serie 524 (Apolo),80,101.0,MTM,530,Diésel-eléctrica,51.25,90.0,9,2026-12-07 21:06:51,Diésel,MTM,Serie 524
+16025,Regional Serie 470 (antes MD),160,200.0,CAF,1540,3.000,76.28,156.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 470
+13394,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+13031,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+15055,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+01463,Locomotora Serie 334 (Euro 3000),200,,Vossloh,2395,Diésel-eléctrica,20.0,85.0,9,2026-12-07 21:06:51,Diésel,Vossloh,Serie 334
+18042,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+04176,Intercity Serie 120 (antes Alvia),250,238.0,CAF/Alstom,4400,25.000  / 3.000,107.36,247.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),CAF,Serie 120
+01181,Intercity Serie 130 (antes Alvia),250,299.0,Talgo/Bombardier,4800,25.000  / 3.000,184.16,312.0,9,2026-12-07 21:06:51,Bitensión (25 kV / 3 kV),Talgo,Serie 130
+14407,Regional Serie 599 (antes MD),160,151.0,Stadler,900,No especificada,43.3,68.0,9,2026-12-07 21:06:51,Desconocida,Stadler,Serie 599
+05382,AVLO Serie 112M,330,365.0,Talgo/Bombardier,8800,25.000,200.0,322.0,9,2026-12-07 21:06:51,Eléctrico 25 kV (alta velocidad),Talgo,Serie 112M
+15610,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447
+13035,Regional Serie 449 (antes MD),160,245.0,CAF/Alstom,2200,3.000,93.84,180.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 449
+14521,Regional Serie 592 (antes MD),120,180.0,Macosa/MTM,652,No especificada,65.46,103.0,9,2026-12-07 21:06:51,Desconocida,Macosa,Serie 592
+15736,Cercanías Serie 447,120,237.0,CAF,1160,3.000,80.0,159.0,9,2026-12-07 21:06:51,Eléctrico 3 kV (convencional),CAF,Serie 447

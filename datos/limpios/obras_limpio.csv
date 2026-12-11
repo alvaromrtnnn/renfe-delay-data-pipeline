@@ -1,0 +1,39 @@
+﻿numero,ciudad,tipo,titulo,id_captura,fecha_hora,comunidad
+1,Castilla y León / Madrid,Incidencia,Descarrilamiento Robledo de Chavela - Zarzalejo,9,2026-12-07 21:06:51,Castilla y León
+1,Castilla y León / Madrid,Incidencia,Descarrilamiento Robledo de Chavela - Zarzalejo,9,2026-12-07 21:06:51,Madrid
+2,Andalucía / Castilla-La Mancha / Madrid,Incidencia,Suspendida la circulación en la línea de alta velocidad Madrid-Andalucía,9,2026-12-07 21:06:51,Andalucía
+2,Andalucía / Castilla-La Mancha / Madrid,Incidencia,Suspendida la circulación en la línea de alta velocidad Madrid-Andalucía,9,2026-12-07 21:06:51,Castilla-La Mancha
+2,Andalucía / Castilla-La Mancha / Madrid,Incidencia,Suspendida la circulación en la línea de alta velocidad Madrid-Andalucía,9,2026-12-07 21:06:51,Madrid
+3,Cataluña,Obra,Obras en Montcada i Reixac,9,2026-12-07 21:06:51,Cataluña
+4,Madrid,Obra,Obras en Atocha Cercanías,9,2026-12-07 21:06:51,Madrid
+5,Madrid,Obra,Obras Villaverde Alto-Atocha Cercanías,9,2026-12-07 21:06:51,Madrid
+6,Cataluña,Obra,Obras entre La Garriga y Figaró,9,2026-12-07 21:06:51,Cataluña
+7,Cataluña,Obra,Obras en Montcada Bifurcació,9,2026-12-07 21:06:51,Cataluña
+8,Asturias,Obra,Obras en Ribadesella,9,2026-12-07 21:06:51,Asturias
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,Aragón
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,Castilla y León
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,Cataluña
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,La Rioja
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,Madrid
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,Navarra
+9,Aragón - Castilla y León - Cataluña - La Rioja - Madrid - Navarra - País Vasco,Obra,Obras Miranda de Ebro-Logroño,9,2026-12-07 21:06:51,País Vasco
+10,Andalucía - Aragón - Castilla-La Mancha,Obra,Obras autopista ferroviaria Algeciras-Zaragoza,9,2026-12-07 21:06:51,Andalucía
+10,Andalucía - Aragón - Castilla-La Mancha,Obra,Obras autopista ferroviaria Algeciras-Zaragoza,9,2026-12-07 21:06:51,Aragón
+10,Andalucía - Aragón - Castilla-La Mancha,Obra,Obras autopista ferroviaria Algeciras-Zaragoza,9,2026-12-07 21:06:51,Castilla-La Mancha
+11,Galicia,Obra,Obras Redondela-O Porriño,9,2026-12-07 21:06:51,Galicia
+12,Castilla-La Mancha - Madrid - Murcia,Obra,Obras Murcia-Almería,9,2026-12-07 21:06:51,Castilla-La Mancha
+12,Castilla-La Mancha - Madrid - Murcia,Obra,Obras Murcia-Almería,9,2026-12-07 21:06:51,Madrid
+12,Castilla-La Mancha - Madrid - Murcia,Obra,Obras Murcia-Almería,9,2026-12-07 21:06:51,Murcia
+13,Andalucía - Castilla-La Mancha - Madrid,Obra,Obras Huércal-Viator - Almería,9,2026-12-07 21:06:51,Andalucía
+13,Andalucía - Castilla-La Mancha - Madrid,Obra,Obras Huércal-Viator - Almería,9,2026-12-07 21:06:51,Castilla-La Mancha
+13,Andalucía - Castilla-La Mancha - Madrid,Obra,Obras Huércal-Viator - Almería,9,2026-12-07 21:06:51,Madrid
+14,Comunidad Valenciana,Obra,Obras Xàtiva-Alcoi,9,2026-12-07 21:06:51,Comunidad Valenciana
+15,Aragón - Castilla-La Mancha - Castilla y León - Madrid,Obra,Obras Guadalajara-Plasencia de Jalón,9,2026-12-07 21:06:51,Aragón
+15,Aragón - Castilla-La Mancha - Castilla y León - Madrid,Obra,Obras Guadalajara-Plasencia de Jalón,9,2026-12-07 21:06:51,Castilla-La Mancha
+15,Aragón - Castilla-La Mancha - Castilla y León - Madrid,Obra,Obras Guadalajara-Plasencia de Jalón,9,2026-12-07 21:06:51,Castilla y León
+15,Aragón - Castilla-La Mancha - Castilla y León - Madrid,Obra,Obras Guadalajara-Plasencia de Jalón,9,2026-12-07 21:06:51,Madrid
+16,Cataluña,Obra,Obras Parets del Vallès-La Garriga,9,2026-12-07 21:06:51,Cataluña
+17,Aragón - Comunidad Valenciana,Obra,Obras en la línea Zaragoza-Teruel-Sagunt,9,2026-12-07 21:06:51,Aragón
+17,Aragón - Comunidad Valenciana,Obra,Obras en la línea Zaragoza-Teruel-Sagunt,9,2026-12-07 21:06:51,Comunidad Valenciana
+18,Comunidad Valenciana,Obra,Restablecimiento tramo Loriguilla-Reva-Buñol...,9,2026-12-07 21:06:51,Comunidad Valenciana
+19,Madrid,Obra,Obras Cercedilla-Cotos,9,2026-12-07 21:06:51,Madrid
