@@ -1,0 +1,1368 @@
+﻿id_tren,origen,destino,tipo,retraso,id_captura,fecha_hora
+15627,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,58,1,
+00621,Vigo Urzaiz,Barcelona-Sants,ALVIA,38,1,
+18063,Madrid-Príncipe Pío,Irun,MEDIA DISTANCIA,33,1,
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,32,1,
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,29,1,
+12960,Ourense,Santiago de Compostela-Daniel Castelao,REGIONAL,27,1,
+15035,Barcelona Estació de França,Caspe,REGIONAL,26,1,
+00460,València-Estació del Nord,Barcelona-Sants,INTERCITY,25,1,
+13014,Sevilla-Santa Justa,Cádiz,MEDIA DISTANCIA,25,1,
+18014,Irun,Madrid-Príncipe Pío,MEDIA DISTANCIA,25,1,
+00622,Barcelona-Sants,Vigo Urzaiz,ALVIA,22,1,
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,EUROMED,21,1,
+08784,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,21,1,
+15045,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,21,1,
+18035,Jaén,Madrid-Chamartín-Clara Campoamor,MEDIA DISTANCIA,20,1,
+05170,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,19,1,
+05162,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,18,1,
+18777,Badajoz,Ciudad Real,REGIONAL,18,1,
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,17,1,
+12608,Vigo-Guixar,Ponferrada,REGIONAL,17,1,
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,EUROMED,16,1,
+18130,Tortosa,Barcelona Estació de França,REGIONAL,16,1,
+12685,Ferrol,A Coruña,MEDIA DISTANCIA,15,1,
+13015,Cádiz,Córdoba-Julio Anguita,MEDIA DISTANCIA,15,1,
+18043,Albacete-Los Llanos,Madrid-Chamartín-Clara Campoamor,MEDIA DISTANCIA,15,1,
+14464,València-Estació del Nord,Vinaròs,REGIONAL,14,1,
+18904,Salamanca,Madrid-Príncipe Pío,MEDIA DISTANCIA,13,1,
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,13,1,
+13083,Jaén,Cádiz,MEDIA DISTANCIA,13,1,
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,MEDIA DISTANCIA,12,1,
+18133,Barcelona Estació de França,Tortosa,REGIONAL,12,1,
+03172,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,11,1,
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,11,1,
+15816,Barcelona-Sants,Portbou,REGIONAL,11,1,
+18330,Alcázar de San Juan,Badajoz,MEDIA DISTANCIA,11,1,
+01463,València-Estació del Nord,Cartagena,INTERCITY,10,1,
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,ALVIA,10,1,
+09172,Vigo Urzaiz,A Coruña,MEDIA DISTANCIA,10,1,
+13909,Málaga María Zambrano,Sevilla-Santa Justa,MEDIA DISTANCIA,10,1,
+18003,Madrid-Príncipe Pío,León,MEDIA DISTANCIA,10,1,
+18075,Zaragoza-Miraflores,Logroño,REGIONAL,10,1,
+71813,Ferrol,Oviedo,REGIONAL,10,1,
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,1,
+18096,València-Estació del Nord,Barcelona Estació de França,REGIONAL,9,1,
+18779,Sevilla-Santa Justa,Cáceres,REGIONAL,9,1,
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,9,1,
+00530,Barcelona-Sants,San Sebastián-Donostia,ALVIA,8,1,
+12607,Ponferrada,Vigo-Guixar,REGIONAL,8,1,
+15872,Portbou,Barcelona-Sants,REGIONAL,8,1,
+18083,Alicante/Alacant-Terminal,Ciudad Real,MEDIA DISTANCIA,8,1,
+18322,Valladolid-Campo Grande,Puebla de Sanabria,REGIONAL,7,1,
+18006,León,Madrid-Príncipe Pío,MEDIA DISTANCIA,6,1,
+15642,Zaragoza Delicias,Canfranc,REGIONAL,5,1,
+18027,València-Estació del Nord,Alcázar de San Juan,REGIONAL,5,1,
+14467,Vinaròs,València-Estació del Nord,REGIONAL,5,1,
+18104,Santander,Valladolid-Campo Grande,REGIONAL,5,1,
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,4,1,
+03192,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,4,1,
+08187,Lleida-Pirineus,Barcelona-Sants,AVANT,4,1,
+13017,Cádiz,Jaén,MEDIA DISTANCIA,4,1,
+15020,Reus,Barcelona Estació de França,REGIONAL,4,1,
+15730,Barcelona-Sants,Figueres,MEDIA DISTANCIA,4,1,
+18132,Tortosa,Barcelona Estació de França,REGIONAL,4,1,
+35968,Barcelona-Sants,Tortosa,AVANT,4,1,
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,ALVIA,3,1,
+08178,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,3,1,
+15038,Flix,Barcelona Estació de França,REGIONAL,3,1,
+09182,Vigo Urzaiz,A Coruña,MEDIA DISTANCIA,3,1,
+13957,Almería,Granada,MEDIA DISTANCIA,3,1,
+08163,Toledo,Albacete-Los Llanos,AVANT,2,1,
+04176,Irun,Madrid-Chamartín-Clara Campoamor,ALVIA,2,1,
+13031,Cádiz,Córdoba-Julio Anguita,MEDIA DISTANCIA,2,1,
+13944,Granada,Almería,MEDIA DISTANCIA,2,1,
+14544,Murcia del Carmen,Cartagena,PROXIMIDAD,2,1,
+18913,Madrid-Príncipe Pío,Salamanca-La Alamedilla,MEDIA DISTANCIA,2,1,
+71832,Oviedo,Ferrol,REGIONAL,2,1,
+71876,Bilbao la Concordia,Feve-León,REGIONAL,2,1,
+04384,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,1,1,
+08189,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,1,1,
+08505,Granada,Sevilla-Santa Justa,AVANT,1,1,
+08955,Granada,Málaga María Zambrano,AVANT,1,1,
+00694,Córdoba-Julio Anguita,Barcelona-Sants,ALVIA,1,1,
+04988,Salamanca,Madrid-Chamartín-Clara Campoamor,ALVIA,1,1,
+12488,Vigo-Guixar,Santiago de Compostela-Daniel Castelao,REGIONAL,1,1,
+14406,Albacete-Los Llanos,València-Estació del Nord,MEDIA DISTANCIA,1,1,
+18005,Madrid-Príncipe Pío,León,MEDIA DISTANCIA,1,1,
+16070,Logroño,Zaragoza-Miraflores,REGIONAL,1,1,
+14304,Tortosa,València-Estació del Nord,REGIONAL,1,1,
+13049,Huelva,Sevilla-Santa Justa,MEDIA DISTANCIA,1,1,
+13086,Zafra,Huelva,MEDIA DISTANCIA,1,1,
+71891,Feve-León,Bilbao la Concordia,REGIONAL,1,1,
+17132,Segovia,Madrid-Atocha Cercanías,REGIONAL,1,1,
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,EUROMED,0,1,
+05183,Alicante/Alacant-Terminal,León,AVE,0,1,
+08575,Granada,Sevilla-Santa Justa,AVANT,0,1,
+09183,A Coruña,Vigo Urzaiz,MEDIA DISTANCIA,0,1,
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,0,1,
+12604,Ponferrada,León,REGIONAL,0,1,
+15653,Canfranc,Zaragoza Delicias,REGIONAL,0,1,
+15786,Figueres,Barcelona-Sants,MEDIA DISTANCIA,0,1,
+15874,Portbou,Barcelona-Sants,MEDIA DISTANCIA,0,1,
+18181,Ciudad Real,Alicante/Alacant-Terminal,MEDIA DISTANCIA,0,1,
+13039,Sevilla-Santa Justa,Huelva,MEDIA DISTANCIA,0,1,
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,ALVIA,0,1,
+12690,A Coruña,Ferrol,MEDIA DISTANCIA,0,1,
+15017,Barcelona Estació de França,Reus,REGIONAL,0,1,
+15659,Huesca,Zaragoza Delicias,REGIONAL,0,1,
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,1,
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,1,
+15039,Barcelona Estació de França,Móra la Nova,REGIONAL,0,1,
+03183,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,1,
+04190,Gijón-Sanz Crespo,Madrid-Chamartín-Clara Campoamor,AVLO,0,1,
+04975,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVLO,0,1,
+05181,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVE,0,1,
+04167,Madrid-Chamartín-Clara Campoamor,Irun,ALVIA,0,1,
+13908,Sevilla-Santa Justa,Málaga María Zambrano,MEDIA DISTANCIA,0,1,
+18131,Barcelona Estació de França,Tortosa,REGIONAL,0,1,
+05182,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,1,
+00297,Badajoz,Madrid-Chamartín-Clara Campoamor,ALVIA,0,1,
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,ALVIA,0,1,
+05890,Madrid-Puerta de Atocha-Almudena Grandes,Castelló de la Plana,AVE,339,2,2026-11-27 16:51:10
+17050,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,93,2,2026-11-27 16:51:10
+05142,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,84,2,2026-11-27 16:51:10
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,78,2,2026-11-27 16:51:10
+00606,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,71,2,2026-11-27 16:51:10
+18040,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,66,2,2026-11-27 16:51:10
+05742,Madrid-Puerta de Atocha-Almudena Grandes,Murcia del Carmen,AVE,64,2,2026-11-27 16:51:10
+18170,Madrid-Chamartín-Clara Campoamor,Puertollano,REGIONAL,64,2,2026-11-27 16:51:10
+05140,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,61,2,2026-11-27 16:51:10
+15812,Barcelona-Sants,Figueres,REGIONAL,52,2,2026-11-27 16:51:10
+18129,Barcelona Estació de França,Tortosa,REGIONAL,52,2,2026-11-27 16:51:10
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,47,2,2026-11-27 16:51:10
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,46,2,2026-11-27 16:51:10
+04565,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVE,46,2,2026-11-27 16:51:10
+05152,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,46,2,2026-11-27 16:51:10
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,45,2,2026-11-27 16:51:10
+15510,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,45,2,2026-11-27 16:51:10
+05143,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,42,2,2026-11-27 16:51:10
+05843,Murcia del Carmen,Madrid-Chamartín-Clara Campoamor,AVE,42,2,2026-11-27 16:51:10
+15043,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,42,2,2026-11-27 16:51:10
+13905,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,37,2,2026-11-27 16:51:10
+15052,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,36,2,2026-11-27 16:51:10
+15918,Barcelona-Sants,Cerbère,REGIONAL,33,2,2026-11-27 16:51:10
+17902,Madrid-Atocha Cercanías,Sevilla-Santa Justa,REGIONAL,32,2,2026-11-27 16:51:10
+03151,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,31,2,2026-11-27 16:51:10
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,29,2,2026-11-27 16:51:10
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,28,2,2026-11-27 16:51:10
+00609,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,26,2,2026-11-27 16:51:10
+18061,Madrid-Príncipe Pío,Irun,REGIONAL,26,2,2026-11-27 16:51:10
+71853,Santander,Bilbao la Concordia,REGIONAL,24,2,2026-11-27 16:51:10
+18073,Zaragoza-Miraflores,Logroño,REGIONAL,23,2,2026-11-27 16:51:10
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,21,2,2026-11-27 16:51:10
+18777,Badajoz,Ciudad Real,REGIONAL,21,2,2026-11-27 16:51:10
+17026,Mérida,Madrid-Atocha Cercanías,REGIONAL,20,2,2026-11-27 16:51:10
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,20,2,2026-11-27 16:51:10
+71852,Santander,Oviedo,REGIONAL,20,2,2026-11-27 16:51:10
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,18,2,2026-11-27 16:51:10
+04142,Santander,Madrid-Chamartín-Clara Campoamor,INTERCITY,18,2,2026-11-27 16:51:10
+71872,Bilbao la Concordia,Santander,REGIONAL,18,2,2026-11-27 16:51:10
+01152,València-Estació del Nord,Barcelona-Sants,AVE,17,2,2026-11-27 16:51:10
+08359,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,17,2,2026-11-27 16:51:10
+15700,Barcelona-Sants,Girona,REGIONAL,16,2,2026-11-27 16:51:10
+04969,Madrid-Chamartín-Clara Campoamor,Salamanca,INTERCITY,15,2,2026-11-27 16:51:10
+15014,Reus,Barcelona Estació de França,REGIONAL,15,2,2026-11-27 16:51:10
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,14,2,2026-11-27 16:51:10
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,14,2,2026-11-27 16:51:10
+13906,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,14,2,2026-11-27 16:51:10
+15657,Binéfar,Zaragoza Delicias,REGIONAL,14,2,2026-11-27 16:51:10
+17161,Madrid-Chamartín-Clara Campoamor,Ávila,REGIONAL,14,2,2026-11-27 16:51:10
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,14,2,2026-11-27 16:51:10
+18907,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,14,2,2026-11-27 16:51:10
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,13,2,2026-11-27 16:51:10
+17041,Puertollano,Madrid-Chamartín-Clara Campoamor,REGIONAL,13,2,2026-11-27 16:51:10
+18021,Zaragoza-Miraflores,Miranda de Ebro,REGIONAL,12,2,2026-11-27 16:51:10
+05382,Ourense,Alicante/Alacant-Terminal,AVE,11,2,2026-11-27 16:51:10
+17221,Ávila,Valladolid-Campo Grande,REGIONAL,11,2,2026-11-27 16:51:10
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,10,2,2026-11-27 16:51:10
+71813,Ferrol,Oviedo,REGIONAL,10,2,2026-11-27 16:51:10
+01162,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,9,2,2026-11-27 16:51:10
+03152,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,2,2026-11-27 16:51:10
+05155,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVLO,9,2,2026-11-27 16:51:10
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,9,2,2026-11-27 16:51:10
+13907,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,9,2,2026-11-27 16:51:10
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,9,2,2026-11-27 16:51:10
+18004,Valladolid-Campo Grande,Madrid-Príncipe Pío,REGIONAL,9,2,2026-11-27 16:51:10
+71802,Ribadeo,Ferrol,REGIONAL,9,2,2026-11-27 16:51:10
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,8,2,2026-11-27 16:51:10
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,8,2,2026-11-27 16:51:10
+12431,A Coruña,Vigo-Guixar,REGIONAL,8,2,2026-11-27 16:51:10
+03140,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,7,2,2026-11-27 16:51:10
+04958,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,7,2,2026-11-27 16:51:10
+08169,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,7,2,2026-11-27 16:51:10
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,7,2,2026-11-27 16:51:10
+18009,Madrid-Príncipe Pío,Vitoria-Gasteiz,REGIONAL,7,2,2026-11-27 16:51:10
+18128,Tortosa,Barcelona Estació de França,REGIONAL,7,2,2026-11-27 16:51:10
+18131,Barcelona Estació de França,Tortosa,REGIONAL,7,2,2026-11-27 16:51:10
+14477,Alicante/Alacant-Terminal,Villena,REGIONAL,7,2,2026-11-27 16:51:10
+18104,Santander,Valladolid-Campo Grande,REGIONAL,7,2,2026-11-27 16:51:10
+01460,Cartagena,València-Estació del Nord,INTERCITY,6,2,2026-11-27 16:51:10
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,6,2,2026-11-27 16:51:10
+08155,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,6,2,2026-11-27 16:51:10
+13032,Córdoba-Julio Anguita,Cádiz,REGIONAL,6,2,2026-11-27 16:51:10
+14202,Cartagena,València-Estació del Nord,REGIONAL,6,2,2026-11-27 16:51:10
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,6,2,2026-11-27 16:51:10
+18076,Logroño,Zaragoza-Miraflores,REGIONAL,6,2,2026-11-27 16:51:10
+18218,Palencia,Medina del Campo,REGIONAL,6,2,2026-11-27 16:51:10
+03141,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,5,2,2026-11-27 16:51:10
+08166,Barcelona-Sants,Lleida-Pirineus,AVANT,5,2,2026-11-27 16:51:10
+09160,Ourense,A Coruña,AVANT,5,2,2026-11-27 16:51:10
+15642,Zaragoza Delicias,Canfranc,REGIONAL,5,2,2026-11-27 16:51:10
+15868,Flaçà,Barcelona-Sants,REGIONAL,5,2,2026-11-27 16:51:10
+15759,Huesca,Zaragoza Delicias,REGIONAL,5,2,2026-11-27 16:51:10
+14446,València-Estació del Nord,Vinaròs,REGIONAL,5,2,2026-11-27 16:51:10
+71832,Oviedo,Ferrol,REGIONAL,5,2,2026-11-27 16:51:10
+01463,València-Estació del Nord,Cartagena,INTERCITY,4,2,2026-11-27 16:51:10
+01371,Barcelona-Sants,Alicante/Alacant-Terminal,INTERCITY,4,2,2026-11-27 16:51:10
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,4,2,2026-11-27 16:51:10
+34123,Barcelona-Sants,Figueres-Vilafant,AVANT,4,2,2026-11-27 16:51:10
+08764,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,4,2,2026-11-27 16:51:10
+12538,Vigo-Guixar,A Coruña,REGIONAL,4,2,2026-11-27 16:51:10
+15866,Portbou,Barcelona-Sants,REGIONAL,4,2,2026-11-27 16:51:10
+10412,El Chorro-Caminito del Rey,Málaga María Zambrano,INTERCITY,3,2,2026-11-27 16:51:10
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,3,2,2026-11-27 16:51:10
+08168,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,3,2,2026-11-27 16:51:10
+04786,Logroño,Madrid-Chamartín-Clara Campoamor,INTERCITY,3,2,2026-11-27 16:51:10
+35623,València-Estació del Nord,Cartagena,REGIONAL,3,2,2026-11-27 16:51:10
+14401,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,3,2,2026-11-27 16:51:10
+14518,Murcia del Carmen,Cartagena,REGIONAL,3,2,2026-11-27 16:51:10
+15726,Barcelona-Sants,Figueres,REGIONAL,3,2,2026-11-27 16:51:10
+15870,Portbou,Barcelona-Sants,REGIONAL,3,2,2026-11-27 16:51:10
+17131,Madrid-Atocha Cercanías,Segovia,REGIONAL,3,2,2026-11-27 16:51:10
+18003,Madrid-Príncipe Pío,León,REGIONAL,3,2,2026-11-27 16:51:10
+13083,Jaén,Cádiz,REGIONAL,3,2,2026-11-27 16:51:10
+71822,Llanes,Oviedo,REGIONAL,3,2,2026-11-27 16:51:10
+03160,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,2,2026-11-27 16:51:10
+34712,Figueres-Vilafant,Barcelona-Sants,AVANT,2,2,2026-11-27 16:51:10
+05160,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,2,2,2026-11-27 16:51:10
+02149,Málaga María Zambrano,Madrid-Puerta de Atocha-Almudena Grandes,AVLO,2,2,2026-11-27 16:51:10
+12600,Ponferrada,León,REGIONAL,2,2,2026-11-27 16:51:10
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,2,2,2026-11-27 16:51:10
+13219,Palma del Río,Campus Universitario de Rabanales,REGIONAL,2,2,2026-11-27 16:51:10
+71876,Bilbao la Concordia,Feve-León,REGIONAL,2,2,2026-11-27 16:51:10
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,1,2,2026-11-27 16:51:10
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,1,2,2026-11-27 16:51:10
+08835,Málaga María Zambrano,Granada,AVANT,1,2,2026-11-27 16:51:10
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,1,2,2026-11-27 16:51:10
+13014,Sevilla-Santa Justa,Cádiz,REGIONAL,1,2,2026-11-27 16:51:10
+15016,Reus,Barcelona Estació de França,REGIONAL,1,2,2026-11-27 16:51:10
+17032,Cáceres,Badajoz,REGIONAL,1,2,2026-11-27 16:51:10
+18023,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,1,2,2026-11-27 16:51:10
+18130,Tortosa,Barcelona Estació de França,REGIONAL,1,2,2026-11-27 16:51:10
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,2,2026-11-27 16:51:10
+12960,Ourense,Santiago de Compostela-Daniel Castelao,REGIONAL,1,2,2026-11-27 16:51:10
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,2,2026-11-27 16:51:10
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,0,2,2026-11-27 16:51:10
+04161,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,0,2,2026-11-27 16:51:10
+05170,León,València-Joaquín Sorolla,AVE,0,2,2026-11-27 16:51:10
+05161,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVE,0,2,2026-11-27 16:51:10
+08162,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,2,2026-11-27 16:51:10
+09162,Vigo Urzaiz,A Coruña,REGIONAL,0,2,2026-11-27 16:51:10
+00632,Zaragoza Delicias,Salamanca,INTERCITY,0,2,2026-11-27 16:51:10
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,2,2026-11-27 16:51:10
+12455,Santiago de Compostela-Daniel Castelao,Vigo-Guixar,REGIONAL,0,2,2026-11-27 16:51:10
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,REGIONAL,0,2,2026-11-27 16:51:10
+18212,Palencia,Valladolid-Campo Grande,REGIONAL,0,2,2026-11-27 16:51:10
+18904,Salamanca,Madrid-Príncipe Pío,REGIONAL,0,2,2026-11-27 16:51:10
+15626,Lleida-Pirineus,Manresa,REGIONAL,0,2,2026-11-27 16:51:10
+15627,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,0,2,2026-11-27 16:51:10
+71891,Feve-León,Bilbao la Concordia,REGIONAL,0,2,2026-11-27 16:51:10
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,0,2,2026-11-27 16:51:10
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,2,2026-11-27 16:51:10
+05750,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,0,2,2026-11-27 16:51:10
+08163,Toledo,Albacete-Los Llanos,AVANT,0,2,2026-11-27 16:51:10
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,0,2,2026-11-27 16:51:10
+14003,València-Estació del Nord,Alicante/Alacant-Terminal,REGIONAL,0,2,2026-11-27 16:51:10
+18006,León,Madrid-Príncipe Pío,REGIONAL,0,2,2026-11-27 16:51:10
+05153,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,0,2,2026-11-27 16:51:10
+18330,Alcázar de San Juan,Badajoz,REGIONAL,0,2,2026-11-27 16:51:10
+05162,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,2,2026-11-27 16:51:10
+13089,Huelva,Zafra,REGIONAL,0,2,2026-11-27 16:51:10
+18314,Salamanca,Valladolid-Campo Grande,REGIONAL,0,2,2026-11-27 16:51:10
+14302,València-Estació del Nord,Tortosa,REGIONAL,0,2,2026-11-27 16:51:10
+08575,Granada,Sevilla-Santa Justa,AVANT,0,2,2026-11-27 16:51:10
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,0,2,2026-11-27 16:51:10
+01131,Barcelona-Sants,València-Estació del Nord,INTERCITY,0,2,2026-11-27 16:51:10
+13942,Granada,Almería,REGIONAL,0,2,2026-11-27 16:51:10
+05890,Madrid-Puerta de Atocha-Almudena Grandes,Castelló de la Plana,AVE,341,3,2026-11-27 17:00:20
+17050,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,93,3,2026-11-27 17:00:20
+05843,Murcia del Carmen,Madrid-Chamartín-Clara Campoamor,AVE,88,3,2026-11-27 17:00:20
+05142,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,86,3,2026-11-27 17:00:20
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,78,3,2026-11-27 17:00:20
+00606,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,72,3,2026-11-27 17:00:20
+05143,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,70,3,2026-11-27 17:00:20
+18040,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,66,3,2026-11-27 17:00:20
+05742,Madrid-Puerta de Atocha-Almudena Grandes,Murcia del Carmen,AVE,64,3,2026-11-27 17:00:20
+05140,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,61,3,2026-11-27 17:00:20
+18129,Barcelona Estació de França,Tortosa,REGIONAL,51,3,2026-11-27 17:00:20
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,49,3,2026-11-27 17:00:20
+04565,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVE,48,3,2026-11-27 17:00:20
+13905,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,48,3,2026-11-27 17:00:20
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,47,3,2026-11-27 17:00:20
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,46,3,2026-11-27 17:00:20
+05152,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,46,3,2026-11-27 17:00:20
+15510,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,45,3,2026-11-27 17:00:20
+15043,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,42,3,2026-11-27 17:00:20
+05155,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVLO,37,3,2026-11-27 17:00:20
+15052,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,37,3,2026-11-27 17:00:20
+03140,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,36,3,2026-11-27 17:00:20
+03151,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,33,3,2026-11-27 17:00:20
+15918,Barcelona-Sants,Cerbère,REGIONAL,33,3,2026-11-27 17:00:20
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,33,3,2026-11-27 17:00:20
+00280,Miranda de Ebro,Bilbao-Intermod. Abando Indalecio Prieto,INTERCITY,29,3,2026-11-27 17:00:20
+71853,Santander,Bilbao la Concordia,REGIONAL,27,3,2026-11-27 17:00:20
+00609,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,26,3,2026-11-27 17:00:20
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,26,3,2026-11-27 17:00:20
+18073,Zaragoza-Miraflores,Logroño,REGIONAL,24,3,2026-11-27 17:00:20
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,23,3,2026-11-27 17:00:20
+18061,Madrid-Príncipe Pío,Irun,REGIONAL,23,3,2026-11-27 17:00:20
+71852,Santander,Oviedo,REGIONAL,22,3,2026-11-27 17:00:20
+18777,Badajoz,Ciudad Real,REGIONAL,21,3,2026-11-27 17:00:20
+71872,Bilbao la Concordia,Santander,REGIONAL,21,3,2026-11-27 17:00:20
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,20,3,2026-11-27 17:00:20
+17026,Mérida,Madrid-Atocha Cercanías,REGIONAL,20,3,2026-11-27 17:00:20
+01152,València-Estació del Nord,Barcelona-Sants,AVE,18,3,2026-11-27 17:00:20
+04142,Santander,Madrid-Chamartín-Clara Campoamor,INTERCITY,17,3,2026-11-27 17:00:20
+13906,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,17,3,2026-11-27 17:00:20
+04325,Madrid-Chamartín-Clara Campoamor,Lugo,INTERCITY,16,3,2026-11-27 17:00:20
+15700,Barcelona-Sants,Girona,REGIONAL,16,3,2026-11-27 17:00:20
+17041,Puertollano,Madrid-Chamartín-Clara Campoamor,REGIONAL,16,3,2026-11-27 17:00:20
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,15,3,2026-11-27 17:00:20
+18907,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,15,3,2026-11-27 17:00:20
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,14,3,2026-11-27 17:00:20
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,14,3,2026-11-27 17:00:20
+15657,Binéfar,Zaragoza Delicias,REGIONAL,14,3,2026-11-27 17:00:20
+15014,Reus,Barcelona Estació de França,REGIONAL,14,3,2026-11-27 17:00:20
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,13,3,2026-11-27 17:00:20
+04958,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,13,3,2026-11-27 17:00:20
+04969,Madrid-Chamartín-Clara Campoamor,Salamanca,INTERCITY,13,3,2026-11-27 17:00:20
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,13,3,2026-11-27 17:00:20
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,13,3,2026-11-27 17:00:20
+08169,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,12,3,2026-11-27 17:00:20
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,12,3,2026-11-27 17:00:20
+13907,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,12,3,2026-11-27 17:00:20
+17221,Ávila,Valladolid-Campo Grande,REGIONAL,12,3,2026-11-27 17:00:20
+18021,Zaragoza-Miraflores,Miranda de Ebro,REGIONAL,12,3,2026-11-27 17:00:20
+05382,Ourense,Alicante/Alacant-Terminal,AVE,11,3,2026-11-27 17:00:20
+15726,Barcelona-Sants,Figueres,REGIONAL,11,3,2026-11-27 17:00:20
+13032,Córdoba-Julio Anguita,Cádiz,REGIONAL,10,3,2026-11-27 17:00:20
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,10,3,2026-11-27 17:00:20
+18004,Valladolid-Campo Grande,Madrid-Príncipe Pío,REGIONAL,10,3,2026-11-27 17:00:20
+18330,Alcázar de San Juan,Badajoz,REGIONAL,10,3,2026-11-27 17:00:20
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,10,3,2026-11-27 17:00:20
+71813,Ferrol,Oviedo,REGIONAL,14,3,2026-11-27 17:00:20
+03152,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,3,2026-11-27 17:00:20
+18128,Tortosa,Barcelona Estació de França,REGIONAL,9,3,2026-11-27 17:00:20
+71802,Ribadeo,Ferrol,REGIONAL,9,3,2026-11-27 17:00:20
+00562,Barcelona-Sants,Pamplona/Iruña,INTERCITY,8,3,2026-11-27 17:00:20
+08166,Barcelona-Sants,Lleida-Pirineus,AVANT,8,3,2026-11-27 17:00:20
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,8,3,2026-11-27 17:00:20
+12431,A Coruña,Vigo-Guixar,REGIONAL,8,3,2026-11-27 17:00:20
+18104,Santander,Valladolid-Campo Grande,REGIONAL,8,3,2026-11-27 17:00:20
+01463,València-Estació del Nord,Cartagena,INTERCITY,7,3,2026-11-27 17:00:20
+01162,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,7,3,2026-11-27 17:00:20
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,7,3,2026-11-27 17:00:20
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,7,3,2026-11-27 17:00:20
+15866,Portbou,Barcelona-Sants,REGIONAL,7,3,2026-11-27 17:00:20
+18009,Madrid-Príncipe Pío,Vitoria-Gasteiz,REGIONAL,7,3,2026-11-27 17:00:20
+18076,Logroño,Zaragoza-Miraflores,REGIONAL,7,3,2026-11-27 17:00:20
+15759,Huesca,Zaragoza Delicias,REGIONAL,7,3,2026-11-27 17:00:20
+14202,Cartagena,València-Estació del Nord,REGIONAL,6,3,2026-11-27 17:00:20
+18130,Tortosa,Barcelona Estació de França,REGIONAL,6,3,2026-11-27 17:00:20
+14446,València-Estació del Nord,Vinaròs,REGIONAL,6,3,2026-11-27 17:00:20
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,5,3,2026-11-27 17:00:20
+01371,Barcelona-Sants,Alicante/Alacant-Terminal,INTERCITY,5,3,2026-11-27 17:00:20
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,5,3,2026-11-27 17:00:20
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,5,3,2026-11-27 17:00:20
+18003,Madrid-Príncipe Pío,León,REGIONAL,5,3,2026-11-27 17:00:20
+18131,Barcelona Estació de França,Tortosa,REGIONAL,5,3,2026-11-27 17:00:20
+18218,Palencia,Medina del Campo,REGIONAL,5,3,2026-11-27 17:00:20
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,5,3,2026-11-27 17:00:20
+71832,Oviedo,Ferrol,REGIONAL,5,3,2026-11-27 17:00:20
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,4,3,2026-11-27 17:00:20
+08764,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,4,3,2026-11-27 17:00:20
+13014,Sevilla-Santa Justa,Cádiz,REGIONAL,4,3,2026-11-27 17:00:20
+15868,Flaçà,Barcelona-Sants,REGIONAL,4,3,2026-11-27 17:00:20
+18023,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,4,3,2026-11-27 17:00:20
+13219,Palma del Río,Campus Universitario de Rabanales,REGIONAL,4,3,2026-11-27 17:00:20
+08835,Málaga María Zambrano,Granada,AVANT,3,3,2026-11-27 17:00:20
+09160,Ourense,A Coruña,AVANT,3,3,2026-11-27 17:00:20
+02149,Málaga María Zambrano,Madrid-Puerta de Atocha-Almudena Grandes,AVLO,3,3,2026-11-27 17:00:20
+04786,Logroño,Madrid-Chamartín-Clara Campoamor,INTERCITY,3,3,2026-11-27 17:00:20
+14401,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,3,3,2026-11-27 17:00:20
+17032,Cáceres,Badajoz,REGIONAL,3,3,2026-11-27 17:00:20
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,3,3,2026-11-27 17:00:20
+71822,Llanes,Oviedo,REGIONAL,3,3,2026-11-27 17:00:20
+01460,Cartagena,València-Estació del Nord,INTERCITY,2,3,2026-11-27 17:00:20
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,2,3,2026-11-27 17:00:20
+34712,Figueres-Vilafant,Barcelona-Sants,AVANT,2,3,2026-11-27 17:00:20
+05160,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,2,3,2026-11-27 17:00:20
+12538,Vigo-Guixar,A Coruña,REGIONAL,2,3,2026-11-27 17:00:20
+12600,Ponferrada,León,REGIONAL,2,3,2026-11-27 17:00:20
+15710,Girona,Barcelona-Sants,REGIONAL,2,3,2026-11-27 17:00:20
+17131,Madrid-Atocha Cercanías,Segovia,REGIONAL,2,3,2026-11-27 17:00:20
+13083,Jaén,Cádiz,REGIONAL,2,3,2026-11-27 17:00:20
+71876,Bilbao la Concordia,Feve-León,REGIONAL,2,3,2026-11-27 17:00:20
+03160,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,1,3,2026-11-27 17:00:20
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,1,3,2026-11-27 17:00:20
+08168,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,1,3,2026-11-27 17:00:20
+09162,Vigo Urzaiz,A Coruña,REGIONAL,1,3,2026-11-27 17:00:20
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,1,3,2026-11-27 17:00:20
+12960,Ourense,Santiago de Compostela-Daniel Castelao,REGIONAL,1,3,2026-11-27 17:00:20
+35623,València-Estació del Nord,Cartagena,REGIONAL,1,3,2026-11-27 17:00:20
+15015,Barcelona Estació de França,Reus,REGIONAL,1,3,2026-11-27 17:00:20
+15870,Portbou,Barcelona-Sants,REGIONAL,1,3,2026-11-27 17:00:20
+18314,Salamanca,Valladolid-Campo Grande,REGIONAL,1,3,2026-11-27 17:00:20
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,3,2026-11-27 17:00:20
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,3,2026-11-27 17:00:20
+04161,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,0,3,2026-11-27 17:00:20
+05170,León,València-Joaquín Sorolla,AVE,0,3,2026-11-27 17:00:20
+05170,León,València-Joaquín Sorolla,AVE,0,3,2026-11-27 17:00:20
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,3,2026-11-27 17:00:20
+08575,Granada,Sevilla-Santa Justa,AVANT,0,3,2026-11-27 17:00:20
+09167,Murcia del Carmen,Alicante/Alacant-Terminal,AVANT,0,3,2026-11-27 17:00:20
+00632,Zaragoza Delicias,Salamanca,INTERCITY,0,3,2026-11-27 17:00:20
+15016,Reus,Barcelona Estació de França,REGIONAL,0,3,2026-11-27 17:00:20
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,REGIONAL,0,3,2026-11-27 17:00:20
+18027,València-Estació del Nord,Alcázar de San Juan,REGIONAL,0,3,2026-11-27 17:00:20
+18083,Villena,Ciudad Real,REGIONAL,0,3,2026-11-27 17:00:20
+18212,Palencia,Valladolid-Campo Grande,REGIONAL,0,3,2026-11-27 17:00:20
+18904,Salamanca,Madrid-Príncipe Pío,REGIONAL,0,3,2026-11-27 17:00:20
+15626,Lleida-Pirineus,Manresa,REGIONAL,0,3,2026-11-27 17:00:20
+15627,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,0,3,2026-11-27 17:00:20
+71891,Feve-León,Bilbao la Concordia,REGIONAL,0,3,2026-11-27 17:00:20
+13240,Alcolea de Córdoba,Villarrubia de Córdoba,REGIONAL,0,3,2026-11-27 17:00:20
+15217,Tarragona,Salou-Port Aventura,REGIONAL,0,3,2026-11-27 17:00:20
+14406,Albacete-Los Llanos,València-Estació del Nord,REGIONAL,0,3,2026-11-27 17:00:20
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,0,3,2026-11-27 17:00:20
+03171,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,3,2026-11-27 17:00:20
+05750,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,0,3,2026-11-27 17:00:20
+05153,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,0,3,2026-11-27 17:00:20
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,3,2026-11-27 17:00:20
+08162,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,3,2026-11-27 17:00:20
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,0,3,2026-11-27 17:00:20
+14003,València-Estació del Nord,Alicante/Alacant-Terminal,REGIONAL,0,3,2026-11-27 17:00:20
+08155,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,0,3,2026-11-27 17:00:20
+15642,Zaragoza Delicias,Canfranc,REGIONAL,0,3,2026-11-27 17:00:20
+13089,Huelva,Zafra,REGIONAL,0,3,2026-11-27 17:00:20
+05162,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,3,2026-11-27 17:00:20
+13942,Granada,Almería,REGIONAL,0,3,2026-11-27 17:00:20
+14302,València-Estació del Nord,Tortosa,REGIONAL,0,3,2026-11-27 17:00:20
+14547,Cartagena,Murcia del Carmen,REGIONAL,0,3,2026-11-27 17:00:20
+05890,Madrid-Puerta de Atocha-Almudena Grandes,Castelló de la Plana,AVE,340,4,2026-11-27 17:09:46
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,94,4,2026-11-27 17:09:46
+17050,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,91,4,2026-11-27 17:09:46
+05843,Murcia del Carmen,Madrid-Chamartín-Clara Campoamor,AVE,87,4,2026-11-27 17:09:46
+05142,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,86,4,2026-11-27 17:09:46
+05143,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,76,4,2026-11-27 17:09:46
+00606,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,71,4,2026-11-27 17:09:46
+05742,Madrid-Puerta de Atocha-Almudena Grandes,Murcia del Carmen,AVE,67,4,2026-11-27 17:09:46
+18040,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,66,4,2026-11-27 17:09:46
+05140,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,61,4,2026-11-27 17:09:46
+13905,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,53,4,2026-11-27 17:09:46
+18129,Barcelona Estació de França,Tortosa,REGIONAL,52,4,2026-11-27 17:09:46
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,50,4,2026-11-27 17:09:46
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,48,4,2026-11-27 17:09:46
+04565,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVE,48,4,2026-11-27 17:09:46
+05155,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVLO,47,4,2026-11-27 17:09:46
+05152,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,46,4,2026-11-27 17:09:46
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,45,4,2026-11-27 17:09:46
+15043,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,45,4,2026-11-27 17:09:46
+15510,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,45,4,2026-11-27 17:09:46
+03140,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,41,4,2026-11-27 17:09:46
+15657,Binéfar,Zaragoza Delicias,REGIONAL,37,4,2026-11-27 17:09:46
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,35,4,2026-11-27 17:09:46
+03151,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,33,4,2026-11-27 17:09:46
+15918,Barcelona-Sants,Cerbère,REGIONAL,31,4,2026-11-27 17:09:46
+00280,Miranda de Ebro,Bilbao-Intermod. Abando Indalecio Prieto,INTERCITY,29,4,2026-11-27 17:09:46
+71853,Santander,Bilbao la Concordia,REGIONAL,28,4,2026-11-27 17:09:46
+05382,Ourense,Alicante/Alacant-Terminal,AVE,27,4,2026-11-27 17:09:46
+00609,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,25,4,2026-11-27 17:09:46
+03308,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,25,4,2026-11-27 17:09:46
+18073,Zaragoza-Miraflores,Logroño,REGIONAL,25,4,2026-11-27 17:09:46
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,24,4,2026-11-27 17:09:46
+17041,Puertollano,Madrid-Chamartín-Clara Campoamor,REGIONAL,24,4,2026-11-27 17:09:46
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,23,4,2026-11-27 17:09:46
+71852,Santander,Oviedo,REGIONAL,22,4,2026-11-27 17:09:46
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,21,4,2026-11-27 17:09:46
+18777,Badajoz,Ciudad Real,REGIONAL,21,4,2026-11-27 17:09:46
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,19,4,2026-11-27 17:09:46
+15700,Barcelona-Sants,Girona,REGIONAL,18,4,2026-11-27 17:09:46
+17026,Mérida,Madrid-Atocha Cercanías,REGIONAL,18,4,2026-11-27 17:09:46
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,17,4,2026-11-27 17:09:46
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,17,4,2026-11-27 17:09:46
+13906,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,17,4,2026-11-27 17:09:46
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,16,4,2026-11-27 17:09:46
+04142,Santander,Madrid-Chamartín-Clara Campoamor,INTERCITY,16,4,2026-11-27 17:09:46
+04325,Madrid-Chamartín-Clara Campoamor,Lugo,INTERCITY,15,4,2026-11-27 17:09:46
+15726,Barcelona-Sants,Figueres,REGIONAL,15,4,2026-11-27 17:09:46
+18021,Zaragoza-Miraflores,Miranda de Ebro,REGIONAL,15,4,2026-11-27 17:09:46
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,15,4,2026-11-27 17:09:46
+18907,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,15,4,2026-11-27 17:09:46
+18907,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,15,4,2026-11-27 17:09:46
+71813,Ferrol,Oviedo,REGIONAL,15,4,2026-11-27 17:09:46
+04958,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,14,4,2026-11-27 17:09:46
+08169,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,14,4,2026-11-27 17:09:46
+71802,Ribadeo,Ferrol,REGIONAL,14,4,2026-11-27 17:09:46
+01152,València-Estació del Nord,Barcelona-Sants,AVE,13,4,2026-11-27 17:09:46
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,13,4,2026-11-27 17:09:46
+18004,Valladolid-Campo Grande,Madrid-Príncipe Pío,REGIONAL,13,4,2026-11-27 17:09:46
+13907,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,12,4,2026-11-27 17:09:46
+17221,Ávila,Valladolid-Campo Grande,REGIONAL,12,4,2026-11-27 17:09:46
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,12,4,2026-11-27 17:09:46
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,11,4,2026-11-27 17:09:46
+13032,Córdoba-Julio Anguita,Cádiz,REGIONAL,11,4,2026-11-27 17:09:46
+04969,Madrid-Chamartín-Clara Campoamor,Salamanca,INTERCITY,10,4,2026-11-27 17:09:46
+08764,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,10,4,2026-11-27 17:09:46
+14202,Cartagena,València-Estació del Nord,REGIONAL,10,4,2026-11-27 17:09:46
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,10,4,2026-11-27 17:09:46
+18035,Jaén,Madrid-Chamartín-Clara Campoamor,REGIONAL,10,4,2026-11-27 17:09:46
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,10,4,2026-11-27 17:09:46
+08166,Barcelona-Sants,Lleida-Pirineus,AVANT,9,4,2026-11-27 17:09:46
+12431,A Coruña,Vigo-Guixar,REGIONAL,9,4,2026-11-27 17:09:46
+18330,Alcázar de San Juan,Badajoz,REGIONAL,9,4,2026-11-27 17:09:46
+15759,Huesca,Zaragoza Delicias,REGIONAL,9,4,2026-11-27 17:09:46
+00562,Barcelona-Sants,Pamplona/Iruña,INTERCITY,8,4,2026-11-27 17:09:46
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,8,4,2026-11-27 17:09:46
+18076,Logroño,Zaragoza-Miraflores,REGIONAL,8,4,2026-11-27 17:09:46
+18128,Tortosa,Barcelona Estació de França,REGIONAL,8,4,2026-11-27 17:09:46
+18131,Barcelona Estació de França,Tortosa,REGIONAL,8,4,2026-11-27 17:09:46
+18104,Santander,Valladolid-Campo Grande,REGIONAL,8,4,2026-11-27 17:09:46
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,7,4,2026-11-27 17:09:46
+15866,Portbou,Barcelona-Sants,REGIONAL,7,4,2026-11-27 17:09:46
+18003,Madrid-Príncipe Pío,León,REGIONAL,7,4,2026-11-27 17:09:46
+18009,Madrid-Príncipe Pío,Vitoria-Gasteiz,REGIONAL,7,4,2026-11-27 17:09:46
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,6,4,2026-11-27 17:09:46
+01463,València-Estació del Nord,Cartagena,INTERCITY,6,4,2026-11-27 17:09:46
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,6,4,2026-11-27 17:09:46
+03152,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,6,4,2026-11-27 17:09:46
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,6,4,2026-11-27 17:09:46
+18130,Tortosa,Barcelona Estació de França,REGIONAL,6,4,2026-11-27 17:09:46
+12600,Ponferrada,León,REGIONAL,5,4,2026-11-27 17:09:46
+18023,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,5,4,2026-11-27 17:09:46
+71832,Oviedo,Ferrol,REGIONAL,5,4,2026-11-27 17:09:46
+71822,Llanes,Oviedo,REGIONAL,5,4,2026-11-27 17:09:46
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,4,4,2026-11-27 17:09:46
+03160,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,4,4,2026-11-27 17:09:46
+05161,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVE,4,4,2026-11-27 17:09:46
+00632,Zaragoza Delicias,Salamanca,INTERCITY,4,4,2026-11-27 17:09:46
+13014,Sevilla-Santa Justa,Cádiz,REGIONAL,4,4,2026-11-27 17:09:46
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,4,4,2026-11-27 17:09:46
+14401,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,4,4,2026-11-27 17:09:46
+15868,Flaçà,Barcelona-Sants,REGIONAL,4,4,2026-11-27 17:09:46
+18083,Villena,Ciudad Real,REGIONAL,4,4,2026-11-27 17:09:46
+18316,Valladolid-Campo Grande,Salamanca-La Alamedilla,REGIONAL,4,4,2026-11-27 17:09:46
+14446,València-Estació del Nord,Vinaròs,REGIONAL,4,4,2026-11-27 17:09:46
+13219,Palma del Río,Campus Universitario de Rabanales,REGIONAL,4,4,2026-11-27 17:09:46
+01371,Barcelona-Sants,Alicante/Alacant-Terminal,INTERCITY,3,4,2026-11-27 17:09:46
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,3,4,2026-11-27 17:09:46
+03172,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,3,4,2026-11-27 17:09:46
+34712,Figueres-Vilafant,Barcelona-Sants,AVANT,3,4,2026-11-27 17:09:46
+08168,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,3,4,2026-11-27 17:09:46
+08835,Málaga María Zambrano,Granada,AVANT,3,4,2026-11-27 17:09:46
+09160,Ourense,A Coruña,AVANT,3,4,2026-11-27 17:09:46
+04786,Logroño,Madrid-Chamartín-Clara Campoamor,INTERCITY,3,4,2026-11-27 17:09:46
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,3,4,2026-11-27 17:09:46
+04161,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,2,4,2026-11-27 17:09:46
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,4,2026-11-27 17:09:46
+09162,Vigo Urzaiz,A Coruña,REGIONAL,2,4,2026-11-27 17:09:46
+09167,Murcia del Carmen,Alicante/Alacant-Terminal,AVANT,2,4,2026-11-27 17:09:46
+12538,Vigo-Guixar,A Coruña,REGIONAL,2,4,2026-11-27 17:09:46
+17131,Madrid-Atocha Cercanías,Segovia,REGIONAL,2,4,2026-11-27 17:09:46
+14450,València-Estació del Nord,Vinaròs,REGIONAL,2,4,2026-11-27 17:09:46
+13083,Jaén,Cádiz,REGIONAL,2,4,2026-11-27 17:09:46
+71876,Bilbao la Concordia,Feve-León,REGIONAL,2,4,2026-11-27 17:09:46
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,2,4,2026-11-27 17:09:46
+01460,Cartagena,València-Estació del Nord,INTERCITY,1,4,2026-11-27 17:09:46
+05153,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,1,4,2026-11-27 17:09:46
+08179,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,1,4,2026-11-27 17:09:46
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,1,4,2026-11-27 17:09:46
+02149,Málaga María Zambrano,Madrid-Puerta de Atocha-Almudena Grandes,AVLO,1,4,2026-11-27 17:09:46
+15015,Barcelona Estació de França,Reus,REGIONAL,1,4,2026-11-27 17:09:46
+15710,Girona,Barcelona-Sants,REGIONAL,1,4,2026-11-27 17:09:46
+15870,Portbou,Barcelona-Sants,REGIONAL,1,4,2026-11-27 17:09:46
+18027,València-Estació del Nord,Alcázar de San Juan,REGIONAL,1,4,2026-11-27 17:09:46
+13240,Alcolea de Córdoba,Villarrubia de Córdoba,REGIONAL,1,4,2026-11-27 17:09:46
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,4,2026-11-27 17:09:46
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,4,2026-11-27 17:09:46
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,0,4,2026-11-27 17:09:46
+05160,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,0,4,2026-11-27 17:09:46
+05170,León,València-Joaquín Sorolla,AVE,0,4,2026-11-27 17:09:46
+08575,Granada,Sevilla-Santa Justa,AVANT,0,4,2026-11-27 17:09:46
+12960,Ourense,Santiago de Compostela-Daniel Castelao,REGIONAL,0,4,2026-11-27 17:09:46
+14406,Albacete-Los Llanos,València-Estació del Nord,REGIONAL,0,4,2026-11-27 17:09:46
+15016,Reus,Barcelona Estació de França,REGIONAL,0,4,2026-11-27 17:09:46
+18314,Salamanca,Valladolid-Campo Grande,REGIONAL,0,4,2026-11-27 17:09:46
+18904,Salamanca,Madrid-Príncipe Pío,REGIONAL,0,4,2026-11-27 17:09:46
+15038,Flix,Barcelona Estació de França,REGIONAL,0,4,2026-11-27 17:09:46
+15626,Lleida-Pirineus,Manresa,REGIONAL,0,4,2026-11-27 17:09:46
+15627,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,0,4,2026-11-27 17:09:46
+71891,Feve-León,Bilbao la Concordia,REGIONAL,0,4,2026-11-27 17:09:46
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,0,4,2026-11-27 17:09:46
+05750,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,0,4,2026-11-27 17:09:46
+18006,León,Madrid-Príncipe Pío,REGIONAL,0,4,2026-11-27 17:09:46
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,0,4,2026-11-27 17:09:46
+18212,Palencia,Valladolid-Campo Grande,REGIONAL,0,4,2026-11-27 17:09:46
+03171,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,4,2026-11-27 17:09:46
+08162,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,4,2026-11-27 17:09:46
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,4,2026-11-27 17:09:46
+14003,València-Estació del Nord,Alicante/Alacant-Terminal,REGIONAL,0,4,2026-11-27 17:09:46
+35623,València-Estació del Nord,Cartagena,REGIONAL,0,4,2026-11-27 17:09:46
+15642,Zaragoza Delicias,Canfranc,REGIONAL,0,4,2026-11-27 17:09:46
+18218,Palencia,Medina del Campo,REGIONAL,0,4,2026-11-27 17:09:46
+08155,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,0,4,2026-11-27 17:09:46
+13089,Huelva,Zafra,REGIONAL,0,4,2026-11-27 17:09:46
+05162,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,4,2026-11-27 17:09:46
+13942,Granada,Almería,REGIONAL,0,4,2026-11-27 17:09:46
+14547,Cartagena,Murcia del Carmen,REGIONAL,0,4,2026-11-27 17:09:46
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,207,5,2026-12-03 18:49:59
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,100,5,2026-12-03 18:49:59
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,99,5,2026-12-03 18:49:59
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,62,5,2026-12-03 18:49:59
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,58,5,2026-12-03 18:49:59
+09171,A Coruña,Ourense,AVANT,54,5,2026-12-03 18:49:59
+18035,Jaén,Madrid-Chamartín-Clara Campoamor,REGIONAL,51,5,2026-12-03 18:49:59
+12608,Vigo-Guixar,Ponferrada,REGIONAL,51,5,2026-12-03 18:49:59
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,43,5,2026-12-03 18:49:59
+03152,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,42,5,2026-12-03 18:49:59
+15876,Portbou,Barcelona-Sants,REGIONAL,40,5,2026-12-03 18:49:59
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,40,5,2026-12-03 18:49:59
+05382,Ourense,Alicante/Alacant-Terminal,AVE,38,5,2026-12-03 18:49:59
+15044,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,38,5,2026-12-03 18:49:59
+18043,Albacete-Los Llanos,Madrid-Chamartín-Clara Campoamor,REGIONAL,38,5,2026-12-03 18:49:59
+03160,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,35,5,2026-12-03 18:49:59
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,35,5,2026-12-03 18:49:59
+15018,Reus,Barcelona Estació de França,REGIONAL,35,5,2026-12-03 18:49:59
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,30,5,2026-12-03 18:49:59
+10021,Madrid-Chamartín-Clara Campoamor,A Coruña,CHARTER,29,5,2026-12-03 18:49:59
+03170,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,28,5,2026-12-03 18:49:59
+15035,Barcelona Estació de França,Caspe,REGIONAL,28,5,2026-12-03 18:49:59
+15870,Portbou,Barcelona-Sants,REGIONAL,26,5,2026-12-03 18:49:59
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,25,5,2026-12-03 18:49:59
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,25,5,2026-12-03 18:49:59
+18023,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,24,5,2026-12-03 18:49:59
+18906,Salamanca,Madrid-Príncipe Pío,REGIONAL,22,5,2026-12-03 18:49:59
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,21,5,2026-12-03 18:49:59
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,20,5,2026-12-03 18:49:59
+15728,Barcelona-Sants,Figueres,REGIONAL,20,5,2026-12-03 18:49:59
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,19,5,2026-12-03 18:49:59
+18027,València-Estació del Nord,Alcázar de San Juan,REGIONAL,19,5,2026-12-03 18:49:59
+18075,Zaragoza-Miraflores,Logroño,REGIONAL,19,5,2026-12-03 18:49:59
+09183,A Coruña,Vigo Urzaiz,REGIONAL,18,5,2026-12-03 18:49:59
+14202,Cartagena,València-Estació del Nord,REGIONAL,17,5,2026-12-03 18:49:59
+15818,Barcelona-Sants,Portbou,REGIONAL,17,5,2026-12-03 18:49:59
+18083,Alicante/Alacant-Terminal,Ciudad Real,REGIONAL,17,5,2026-12-03 18:49:59
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,17,5,2026-12-03 18:49:59
+03172,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,16,5,2026-12-03 18:49:59
+08187,Lleida-Pirineus,Barcelona-Sants,AVANT,16,5,2026-12-03 18:49:59
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,16,5,2026-12-03 18:49:59
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,16,5,2026-12-03 18:49:59
+15642,Zaragoza Delicias,Canfranc,REGIONAL,16,5,2026-12-03 18:49:59
+04975,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVLO,15,5,2026-12-03 18:49:59
+18104,Santander,Valladolid-Campo Grande,REGIONAL,14,5,2026-12-03 18:49:59
+71813,Ferrol,Oviedo,REGIONAL,14,5,2026-12-03 18:49:59
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,13,5,2026-12-03 18:49:59
+13241,Villarrubia de Córdoba,Alcolea de Córdoba,REGIONAL,13,5,2026-12-03 18:49:59
+35623,València-Estació del Nord,Cartagena,REGIONAL,13,5,2026-12-03 18:49:59
+18065,Madrid-Príncipe Pío,Altsasu,REGIONAL,13,5,2026-12-03 18:49:59
+18904,Salamanca,Madrid-Príncipe Pío,REGIONAL,13,5,2026-12-03 18:49:59
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,12,5,2026-12-03 18:49:59
+08389,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,12,5,2026-12-03 18:49:59
+15509,Lleida-Pirineus,Zaragoza Delicias,REGIONAL,12,5,2026-12-03 18:49:59
+18003,Madrid-Príncipe Pío,León,REGIONAL,12,5,2026-12-03 18:49:59
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,12,5,2026-12-03 18:49:59
+18034,Madrid-Chamartín-Clara Campoamor,Jaén,REGIONAL,12,5,2026-12-03 18:49:59
+04384,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,11,5,2026-12-03 18:49:59
+15638,Lleida-Pirineus,Cervera,REGIONAL,11,5,2026-12-03 18:49:59
+04179,Madrid-Chamartín-Clara Campoamor,Ponferrada,INTERCITY,10,5,2026-12-03 18:49:59
+18132,Tortosa,Barcelona Estació de França,REGIONAL,10,5,2026-12-03 18:49:59
+71891,Feve-León,Bilbao la Concordia,REGIONAL,10,5,2026-12-03 18:49:59
+71891,Feve-León,Bilbao la Concordia,REGIONAL,10,5,2026-12-03 18:49:59
+71833,Oviedo,Santander,REGIONAL,10,5,2026-12-03 18:49:59
+01463,València-Estació del Nord,Cartagena,INTERCITY,9,5,2026-12-03 18:49:59
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,9,5,2026-12-03 18:49:59
+04565,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVE,9,5,2026-12-03 18:49:59
+18006,León,Madrid-Príncipe Pío,REGIONAL,9,5,2026-12-03 18:49:59
+14464,València-Estació del Nord,Vinaròs,REGIONAL,9,5,2026-12-03 18:49:59
+71876,Bilbao la Concordia,Feve-León,REGIONAL,9,5,2026-12-03 18:49:59
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,8,5,2026-12-03 18:49:59
+13909,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,8,5,2026-12-03 18:49:59
+15816,Barcelona-Sants,Portbou,REGIONAL,8,5,2026-12-03 18:49:59
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,8,5,2026-12-03 18:49:59
+35832,Madrid-Atocha Cercanías,Puertollano,AVANT,8,5,2026-12-03 18:49:59
+05792,Burgos-Rosa Manzano,Murcia del Carmen,AVE,7,5,2026-12-03 18:49:59
+08178,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,7,5,2026-12-03 18:49:59
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,7,5,2026-12-03 18:49:59
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,7,5,2026-12-03 18:49:59
+15045,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,7,5,2026-12-03 18:49:59
+18913,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,7,5,2026-12-03 18:49:59
+35824,Madrid-Atocha Cercanías,Puertollano,AVANT,7,5,2026-12-03 18:49:59
+03182,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,6,5,2026-12-03 18:49:59
+04161,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,6,5,2026-12-03 18:49:59
+09172,Vigo Urzaiz,A Coruña,REGIONAL,6,5,2026-12-03 18:49:59
+15784,Figueres,Barcelona-Sants,REGIONAL,6,5,2026-12-03 18:49:59
+15874,Girona,Barcelona-Sants,REGIONAL,5,5,2026-12-03 18:49:59
+18042,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,5,5,2026-12-03 18:49:59
+35968,Barcelona-Sants,Tortosa,AVANT,5,5,2026-12-03 18:49:59
+03173,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,4,5,2026-12-03 18:49:59
+05184,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVLO,4,5,2026-12-03 18:49:59
+08186,Barcelona-Sants,Lleida-Pirineus,AVANT,4,5,2026-12-03 18:49:59
+08784,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,4,5,2026-12-03 18:49:59
+17810,Villanueva de la Serena,Badajoz,REGIONAL,4,5,2026-12-03 18:49:59
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,3,5,2026-12-03 18:49:59
+00632,Zaragoza Delicias,Salamanca,INTERCITY,3,5,2026-12-03 18:49:59
+13017,Cádiz,Jaén,REGIONAL,3,5,2026-12-03 18:49:59
+00632,Zaragoza Delicias,Salamanca,INTERCITY,3,5,2026-12-03 18:49:59
+13017,Cádiz,Jaén,REGIONAL,3,5,2026-12-03 18:49:59
+13031,Cádiz,Córdoba-Julio Anguita,REGIONAL,3,5,2026-12-03 18:49:59
+15017,Barcelona Estació de França,Reus,REGIONAL,3,5,2026-12-03 18:49:59
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,3,5,2026-12-03 18:49:59
+18133,Barcelona Estació de França,Tortosa,REGIONAL,3,5,2026-12-03 18:49:59
+14467,Vinaròs,València-Estació del Nord,REGIONAL,3,5,2026-12-03 18:49:59
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,3,5,2026-12-03 18:49:59
+13083,Jaén,Cádiz,REGIONAL,3,5,2026-12-03 18:49:59
+13957,Almería,Granada,REGIONAL,3,5,2026-12-03 18:49:59
+03192,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,5,2026-12-03 18:49:59
+08505,Granada,Sevilla-Santa Justa,AVANT,2,5,2026-12-03 18:49:59
+08575,Granada,Sevilla-Santa Justa,AVANT,2,5,2026-12-03 18:49:59
+12607,Ponferrada,Vigo-Guixar,REGIONAL,2,5,2026-12-03 18:49:59
+17702,Madrid-Atocha Cercanías,Talavera de la Reina,REGIONAL,2,5,2026-12-03 18:49:59
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,REGIONAL,2,5,2026-12-03 18:49:59
+18096,València-Estació del Nord,Barcelona Estació de França,REGIONAL,2,5,2026-12-03 18:49:59
+09182,Vigo Urzaiz,A Coruña,REGIONAL,2,5,2026-12-03 18:49:59
+13049,Huelva,Sevilla-Santa Justa,REGIONAL,2,5,2026-12-03 18:49:59
+71832,Oviedo,Ferrol,REGIONAL,2,5,2026-12-03 18:49:59
+71823,Oviedo,Llanes,REGIONAL,2,5,2026-12-03 18:49:59
+03181,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,1,5,2026-12-03 18:49:59
+05170,León,València-Joaquín Sorolla,AVE,1,5,2026-12-03 18:49:59
+08175,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,1,5,2026-12-03 18:49:59
+08189,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,1,5,2026-12-03 18:49:59
+08163,Toledo,Albacete-Los Llanos,AVANT,1,5,2026-12-03 18:49:59
+00194,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,1,5,2026-12-03 18:49:59
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,1,5,2026-12-03 18:49:59
+15020,Reus,Barcelona Estació de França,REGIONAL,1,5,2026-12-03 18:49:59
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,1,5,2026-12-03 18:49:59
+18322,Valladolid-Campo Grande,Puebla de Sanabria,REGIONAL,1,5,2026-12-03 18:49:59
+14304,Tortosa,València-Estació del Nord,REGIONAL,1,5,2026-12-03 18:49:59
+08183,Toledo,Madrid-Puerta de Atocha-Almudena Grandes,AVANT,1,5,2026-12-03 18:49:59
+03180,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,5,2026-12-03 18:49:59
+04375,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,0,5,2026-12-03 18:49:59
+05183,Alicante/Alacant-Terminal,León,AVE,0,5,2026-12-03 18:49:59
+05200,León,València-Joaquín Sorolla,AVE,0,5,2026-12-03 18:49:59
+04167,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,0,5,2026-12-03 18:49:59
+04786,Logroño,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,5,2026-12-03 18:49:59
+04988,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,5,2026-12-03 18:49:59
+12488,Vigo-Guixar,Santiago de Compostela-Daniel Castelao,REGIONAL,0,5,2026-12-03 18:49:59
+12690,A Coruña,Ferrol,REGIONAL,0,5,2026-12-03 18:49:59
+13944,Granada,Almería,REGIONAL,0,5,2026-12-03 18:49:59
+13908,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,0,5,2026-12-03 18:49:59
+14406,Albacete-Los Llanos,València-Estació del Nord,REGIONAL,0,5,2026-12-03 18:49:59
+15653,Canfranc,Zaragoza Delicias,REGIONAL,0,5,2026-12-03 18:49:59
+15818,Barcelona-Sants,Portbou,REGIONAL,0,5,2026-12-03 18:49:59
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,REGIONAL,0,5,2026-12-03 18:49:59
+18181,Ciudad Real,Alicante/Alacant-Terminal,REGIONAL,0,5,2026-12-03 18:49:59
+08182,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,5,2026-12-03 18:49:59
+15659,Huesca,Zaragoza Delicias,REGIONAL,0,5,2026-12-03 18:49:59
+15039,Barcelona Estació de França,Móra la Nova,REGIONAL,0,5,2026-12-03 18:49:59
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,0,5,2026-12-03 18:49:59
+04190,Gijón-Sanz Crespo,Madrid-Chamartín-Clara Campoamor,AVLO,0,5,2026-12-03 18:49:59
+08955,Granada,Málaga María Zambrano,AVANT,0,5,2026-12-03 18:49:59
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,5,2026-12-03 18:49:59
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,5,2026-12-03 18:49:59
+15038,Flix,Barcelona Estació de França,REGIONAL,0,5,2026-12-03 18:49:59
+03171,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,5,2026-12-03 18:49:59
+05182,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,5,2026-12-03 18:49:59
+18131,Barcelona Estació de França,Tortosa,REGIONAL,0,5,2026-12-03 18:49:59
+13039,Sevilla-Santa Justa,Huelva,REGIONAL,0,5,2026-12-03 18:49:59
+00460,València-Estació del Nord,Barcelona-Sants,INTERCITY,0,5,2026-12-03 18:49:59
+04170,Avilés,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,5,2026-12-03 18:49:59
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,5,2026-12-03 18:49:59
+03183,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,5,2026-12-03 18:49:59
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,0,5,2026-12-03 18:49:59
+00295,Badajoz,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,5,2026-12-03 18:49:59
+18330,Alcázar de San Juan,Badajoz,REGIONAL,0,5,2026-12-03 18:49:59
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,207,6,2026-12-03 18:52:09
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,101,6,2026-12-03 18:52:09
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,100,6,2026-12-03 18:52:09
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,63,6,2026-12-03 18:52:09
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,58,6,2026-12-03 18:52:09
+09171,A Coruña,Ourense,AVANT,54,6,2026-12-03 18:52:09
+18035,Jaén,Madrid-Chamartín-Clara Campoamor,REGIONAL,51,6,2026-12-03 18:52:09
+12608,Vigo-Guixar,Ponferrada,REGIONAL,51,6,2026-12-03 18:52:09
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,40,6,2026-12-03 18:52:09
+15876,Portbou,Barcelona-Sants,REGIONAL,40,6,2026-12-03 18:52:09
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,40,6,2026-12-03 18:52:09
+05382,Ourense,Alicante/Alacant-Terminal,AVE,38,6,2026-12-03 18:52:09
+18043,Albacete-Los Llanos,Madrid-Chamartín-Clara Campoamor,REGIONAL,38,6,2026-12-03 18:52:09
+15044,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,37,6,2026-12-03 18:52:09
+10021,Madrid-Chamartín-Clara Campoamor,A Coruña,CHARTER,36,6,2026-12-03 18:52:09
+15018,Reus,Barcelona Estació de França,REGIONAL,35,6,2026-12-03 18:52:09
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,34,6,2026-12-03 18:52:09
+03160,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,33,6,2026-12-03 18:52:09
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,32,6,2026-12-03 18:52:09
+15035,Barcelona Estació de França,Caspe,REGIONAL,30,6,2026-12-03 18:52:09
+03170,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,28,6,2026-12-03 18:52:09
+15870,Portbou,Barcelona-Sants,REGIONAL,26,6,2026-12-03 18:52:09
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,25,6,2026-12-03 18:52:09
+15728,Barcelona-Sants,Figueres,REGIONAL,24,6,2026-12-03 18:52:09
+18023,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,23,6,2026-12-03 18:52:09
+18906,Salamanca,Madrid-Príncipe Pío,REGIONAL,22,6,2026-12-03 18:52:09
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,20,6,2026-12-03 18:52:09
+03163,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,20,6,2026-12-03 18:52:09
+18075,Zaragoza-Miraflores,Logroño,REGIONAL,20,6,2026-12-03 18:52:09
+04975,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVLO,19,6,2026-12-03 18:52:09
+09172,Vigo Urzaiz,A Coruña,REGIONAL,19,6,2026-12-03 18:52:09
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,19,6,2026-12-03 18:52:09
+18027,València-Estació del Nord,Alcázar de San Juan,REGIONAL,19,6,2026-12-03 18:52:09
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,18,6,2026-12-03 18:52:09
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,18,6,2026-12-03 18:52:09
+09183,A Coruña,Vigo Urzaiz,REGIONAL,18,6,2026-12-03 18:52:09
+18083,Alicante/Alacant-Terminal,Ciudad Real,REGIONAL,17,6,2026-12-03 18:52:09
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,17,6,2026-12-03 18:52:09
+18083,Alicante/Alacant-Terminal,Ciudad Real,REGIONAL,17,6,2026-12-03 18:52:09
+18063,Madrid-Príncipe Pío,Irun,REGIONAL,17,6,2026-12-03 18:52:09
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,16,6,2026-12-03 18:52:09
+14202,Cartagena,València-Estació del Nord,REGIONAL,16,6,2026-12-03 18:52:09
+15642,Zaragoza Delicias,Canfranc,REGIONAL,16,6,2026-12-03 18:52:09
+35623,València-Estació del Nord,Cartagena,REGIONAL,15,6,2026-12-03 18:52:09
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,14,6,2026-12-03 18:52:09
+18003,Madrid-Príncipe Pío,León,REGIONAL,14,6,2026-12-03 18:52:09
+18065,Madrid-Príncipe Pío,Altsasu,REGIONAL,14,6,2026-12-03 18:52:09
+18904,Salamanca,Madrid-Príncipe Pío,REGIONAL,14,6,2026-12-03 18:52:09
+18104,Santander,Valladolid-Campo Grande,REGIONAL,14,6,2026-12-03 18:52:09
+71813,Ferrol,Oviedo,REGIONAL,14,6,2026-12-03 18:52:09
+01463,València-Estació del Nord,Cartagena,INTERCITY,13,6,2026-12-03 18:52:09
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,13,6,2026-12-03 18:52:09
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,12,6,2026-12-03 18:52:09
+15509,Lleida-Pirineus,Zaragoza Delicias,REGIONAL,12,6,2026-12-03 18:52:09
+04384,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,11,6,2026-12-03 18:52:09
+08389,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,11,6,2026-12-03 18:52:09
+18034,Madrid-Chamartín-Clara Campoamor,Jaén,REGIONAL,11,6,2026-12-03 18:52:09
+15638,Lleida-Pirineus,Cervera,REGIONAL,11,6,2026-12-03 18:52:09
+13039,Sevilla-Santa Justa,Huelva,REGIONAL,11,6,2026-12-03 18:52:09
+04179,Madrid-Chamartín-Clara Campoamor,Ponferrada,INTERCITY,10,6,2026-12-03 18:52:09
+18130,Tortosa,Barcelona Estació de França,REGIONAL,10,6,2026-12-03 18:52:09
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,10,6,2026-12-03 18:52:09
+71891,Feve-León,Bilbao la Concordia,REGIONAL,10,6,2026-12-03 18:52:09
+71833,Oviedo,Santander,REGIONAL,10,6,2026-12-03 18:52:09
+04565,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVE,9,6,2026-12-03 18:52:09
+18006,León,Madrid-Príncipe Pío,REGIONAL,9,6,2026-12-03 18:52:09
+14464,València-Estació del Nord,Vinaròs,REGIONAL,9,6,2026-12-03 18:52:09
+71876,Bilbao la Concordia,Feve-León,REGIONAL,9,6,2026-12-03 18:52:09
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,8,6,2026-12-03 18:52:09
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,8,6,2026-12-03 18:52:09
+08178,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,8,6,2026-12-03 18:52:09
+13909,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,8,6,2026-12-03 18:52:09
+15816,Barcelona-Sants,Portbou,REGIONAL,8,6,2026-12-03 18:52:09
+35832,Madrid-Atocha Cercanías,Puertollano,AVANT,8,6,2026-12-03 18:52:09
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,7,6,2026-12-03 18:52:09
+04161,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,7,6,2026-12-03 18:52:09
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,7,6,2026-12-03 18:52:09
+15045,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,7,6,2026-12-03 18:52:09
+18132,Tortosa,Barcelona Estació de França,REGIONAL,7,6,2026-12-03 18:52:09
+18913,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,7,6,2026-12-03 18:52:09
+35824,Madrid-Atocha Cercanías,Puertollano,AVANT,7,6,2026-12-03 18:52:09
+03182,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,6,6,2026-12-03 18:52:09
+05792,Burgos-Rosa Manzano,Murcia del Carmen,AVE,6,6,2026-12-03 18:52:09
+08186,Barcelona-Sants,Lleida-Pirineus,AVANT,6,6,2026-12-03 18:52:09
+15874,Girona,Barcelona-Sants,REGIONAL,6,6,2026-12-03 18:52:09
+05184,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVLO,5,6,2026-12-03 18:52:09
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,5,6,2026-12-03 18:52:09
+13031,Cádiz,Córdoba-Julio Anguita,REGIONAL,5,6,2026-12-03 18:52:09
+14544,Murcia del Carmen,Cartagena,REGIONAL,5,6,2026-12-03 18:52:09
+15784,Figueres,Barcelona-Sants,REGIONAL,5,6,2026-12-03 18:52:09
+17810,Villanueva de la Serena,Badajoz,REGIONAL,5,6,2026-12-03 18:52:09
+18042,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,5,6,2026-12-03 18:52:09
+03181,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,4,6,2026-12-03 18:52:09
+08784,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,4,6,2026-12-03 18:52:09
+15020,Reus,Barcelona Estació de França,REGIONAL,4,6,2026-12-03 18:52:09
+35968,Barcelona-Sants,Tortosa,AVANT,4,6,2026-12-03 18:52:09
+13083,Jaén,Cádiz,REGIONAL,4,6,2026-12-03 18:52:09
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,3,6,2026-12-03 18:52:09
+03173,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,3,6,2026-12-03 18:52:09
+00632,Zaragoza Delicias,Salamanca,INTERCITY,3,6,2026-12-03 18:52:09
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,3,6,2026-12-03 18:52:09
+12967,Santiago de Compostela-Daniel Castelao,Ourense,REGIONAL,3,6,2026-12-03 18:52:09
+15017,Barcelona Estació de França,Reus,REGIONAL,3,6,2026-12-03 18:52:09
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,3,6,2026-12-03 18:52:09
+18133,Barcelona Estació de França,Tortosa,REGIONAL,3,6,2026-12-03 18:52:09
+09182,Vigo Urzaiz,A Coruña,REGIONAL,3,6,2026-12-03 18:52:09
+13957,Almería,Granada,REGIONAL,3,6,2026-12-03 18:52:09
+12607,Ponferrada,Vigo-Guixar,REGIONAL,2,6,2026-12-03 18:52:09
+14406,Albacete-Los Llanos,València-Estació del Nord,REGIONAL,2,6,2026-12-03 18:52:09
+18322,Valladolid-Campo Grande,Puebla de Sanabria,REGIONAL,2,6,2026-12-03 18:52:09
+35824,Madrid-Atocha Cercanías,Puertollano,AVANT,2,6,2026-12-03 18:52:09
+13049,Huelva,Sevilla-Santa Justa,REGIONAL,2,6,2026-12-03 18:52:09
+71832,Oviedo,Ferrol,REGIONAL,2,6,2026-12-03 18:52:09
+71823,Oviedo,Llanes,REGIONAL,2,6,2026-12-03 18:52:09
+15786,Figueres,Barcelona-Sants,REGIONAL,2,6,2026-12-03 18:52:09
+03192,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,6,2026-12-03 18:52:09
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,1,6,2026-12-03 18:52:09
+04190,Gijón-Sanz Crespo,Madrid-Chamartín-Clara Campoamor,AVLO,1,6,2026-12-03 18:52:09
+05170,León,València-Joaquín Sorolla,AVE,1,6,2026-12-03 18:52:09
+08175,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,1,6,2026-12-03 18:52:09
+08183,Toledo,Madrid-Puerta de Atocha-Almudena Grandes,AVANT,1,6,2026-12-03 18:52:09
+08505,Granada,Sevilla-Santa Justa,AVANT,1,6,2026-12-03 18:52:09
+13017,Cádiz,Jaén,REGIONAL,1,6,2026-12-03 18:52:09
+13908,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,1,6,2026-12-03 18:52:09
+15732,Barcelona-Sants,Figueres,REGIONAL,1,6,2026-12-03 18:52:09
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,1,6,2026-12-03 18:52:09
+14304,Tortosa,València-Estació del Nord,REGIONAL,1,6,2026-12-03 18:52:09
+03180,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,6,2026-12-03 18:52:09
+04375,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,0,6,2026-12-03 18:52:09
+05183,Alicante/Alacant-Terminal,León,AVE,0,6,2026-12-03 18:52:09
+05200,León,València-Joaquín Sorolla,AVE,0,6,2026-12-03 18:52:09
+08182,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,6,2026-12-03 18:52:09
+08189,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,0,6,2026-12-03 18:52:09
+08163,Toledo,Albacete-Los Llanos,AVANT,0,6,2026-12-03 18:52:09
+00194,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,0,6,2026-12-03 18:52:09
+04786,Logroño,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+04988,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+12488,Vigo-Guixar,Santiago de Compostela-Daniel Castelao,REGIONAL,0,6,2026-12-03 18:52:09
+12690,A Coruña,Ferrol,REGIONAL,0,6,2026-12-03 18:52:09
+13944,Granada,Almería,REGIONAL,0,6,2026-12-03 18:52:09
+15653,Canfranc,Zaragoza Delicias,REGIONAL,0,6,2026-12-03 18:52:09
+15818,Barcelona-Sants,Portbou,REGIONAL,0,6,2026-12-03 18:52:09
+18131,Barcelona Estació de França,Tortosa,REGIONAL,0,6,2026-12-03 18:52:09
+15039,Barcelona Estació de França,Móra la Nova,REGIONAL,0,6,2026-12-03 18:52:09
+03180,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,6,2026-12-03 18:52:09
+05181,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVE,0,6,2026-12-03 18:52:09
+08575,Granada,Sevilla-Santa Justa,AVANT,0,6,2026-12-03 18:52:09
+08955,Granada,Málaga María Zambrano,AVANT,0,6,2026-12-03 18:52:09
+04167,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,0,6,2026-12-03 18:52:09
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+04988,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,6,2026-12-03 18:52:09
+00460,València-Estació del Nord,Barcelona-Sants,INTERCITY,0,6,2026-12-03 18:52:09
+03183,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,6,2026-12-03 18:52:09
+05182,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,6,2026-12-03 18:52:09
+15659,Huesca,Zaragoza Delicias,REGIONAL,0,6,2026-12-03 18:52:09
+18096,València-Estació del Nord,Barcelona Estació de França,REGIONAL,0,6,2026-12-03 18:52:09
+18181,Ciudad Real,Alicante/Alacant-Terminal,REGIONAL,0,6,2026-12-03 18:52:09
+15038,Flix,Barcelona Estació de França,REGIONAL,0,6,2026-12-03 18:52:09
+03171,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,6,2026-12-03 18:52:09
+04170,Avilés,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,6,2026-12-03 18:52:09
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,0,6,2026-12-03 18:52:09
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,0,6,2026-12-03 18:52:09
+17702,Madrid-Atocha Cercanías,Talavera de la Reina,REGIONAL,0,6,2026-12-03 18:52:09
+00295,Badajoz,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,6,2026-12-03 18:52:09
+05171,València-Joaquín Sorolla,Burgos-Rosa Manzano,AVE,0,6,2026-12-03 18:52:09
+18005,Madrid-Príncipe Pío,León,REGIONAL,0,6,2026-12-03 18:52:09
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,108,7,2026-12-04 16:02:02
+35817,Puertollano,Madrid-Atocha Cercanías,AVANT,68,7,2026-12-04 16:02:02
+01131,Barcelona-Sants,València-Estació del Nord,INTERCITY,62,7,2026-12-04 16:02:02
+04257,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,46,7,2026-12-04 16:02:02
+00438,Barcelona-Sants,Bilbao-Intermod. Abando Indalecio Prieto,INTERCITY,40,7,2026-12-04 16:02:02
+13905,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,37,7,2026-12-04 16:02:02
+18905,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,35,7,2026-12-04 16:02:02
+03308,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,32,7,2026-12-04 16:02:02
+18126,Tortosa,Barcelona Estació de França,REGIONAL,32,7,2026-12-04 16:02:02
+03130,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,31,7,2026-12-04 16:02:02
+05750,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,30,7,2026-12-04 16:02:02
+00697,Barcelona-Sants,Córdoba-Julio Anguita,INTERCITY,29,7,2026-12-04 16:02:02
+03123,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,27,7,2026-12-04 16:02:02
+15052,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,25,7,2026-12-04 16:02:02
+03152,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,23,7,2026-12-04 16:02:02
+04142,Santander,Madrid-Chamartín-Clara Campoamor,INTERCITY,23,7,2026-12-04 16:02:02
+01152,València-Estació del Nord,Barcelona-Sants,AVE,22,7,2026-12-04 16:02:02
+15011,Barcelona Estació de França,Reus,REGIONAL,22,7,2026-12-04 16:02:02
+15043,Barcelona Estació de França,Lleida-Pirineus,REGIONAL,22,7,2026-12-04 16:02:02
+09730,Marseille St Charles,Madrid-Puerta de Atocha-Almudena Grandes,AVE,21,7,2026-12-04 16:02:02
+71872,Bilbao la Concordia,Santander,REGIONAL,20,7,2026-12-04 16:02:02
+03140,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,19,7,2026-12-04 16:02:02
+04254,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,19,7,2026-12-04 16:02:02
+18061,Madrid-Príncipe Pío,Irun,REGIONAL,19,7,2026-12-04 16:02:02
+34113,Barcelona-Sants,Figueres-Vilafant,AVANT,18,7,2026-12-04 16:02:02
+17041,Puertollano,Madrid-Chamartín-Clara Campoamor,REGIONAL,18,7,2026-12-04 16:02:02
+17050,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,18,7,2026-12-04 16:02:02
+15812,Barcelona-Sants,Figueres,REGIONAL,17,7,2026-12-04 16:02:02
+14405,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,16,7,2026-12-04 16:02:02
+18012,Irun,Madrid-Príncipe Pío,REGIONAL,16,7,2026-12-04 16:02:02
+18129,Barcelona Estació de França,Tortosa,REGIONAL,15,7,2026-12-04 16:02:02
+13013,Cádiz,Sevilla-Santa Justa,REGIONAL,15,7,2026-12-04 16:02:02
+15009,Barcelona Estació de França,Flix,REGIONAL,14,7,2026-12-04 16:02:02
+71853,Santander,Bilbao la Concordia,REGIONAL,14,7,2026-12-04 16:02:02
+03131,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,13,7,2026-12-04 16:02:02
+12684,A Coruña,Ferrol,REGIONAL,12,7,2026-12-04 16:02:02
+17161,Madrid-Chamartín-Clara Campoamor,Ávila,REGIONAL,12,7,2026-12-04 16:02:02
+18040,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,12,7,2026-12-04 16:02:02
+18330,Alcázar de San Juan,Badajoz,REGIONAL,12,7,2026-12-04 16:02:02
+12696,Lugo,Ourense,REGIONAL,11,7,2026-12-04 16:02:02
+18009,Madrid-Príncipe Pío,Vitoria-Gasteiz,REGIONAL,11,7,2026-12-04 16:02:02
+14476,Villena,Alicante/Alacant-Terminal,REGIONAL,11,7,2026-12-04 16:02:02
+01463,València-Estació del Nord,Cartagena,INTERCITY,10,7,2026-12-04 16:02:02
+00530,Barcelona-Sants,San Sebastián-Donostia,INTERCITY,10,7,2026-12-04 16:02:02
+04958,Salamanca,Madrid-Chamartín-Clara Campoamor,INTERCITY,10,7,2026-12-04 16:02:02
+15782,Figueres,Barcelona-Sants,REGIONAL,10,7,2026-12-04 16:02:02
+17104,Ávila,Madrid-Atocha Cercanías,REGIONAL,10,7,2026-12-04 16:02:02
+18306,Salamanca,Palencia,REGIONAL,10,7,2026-12-04 16:02:02
+18907,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,10,7,2026-12-04 16:02:02
+00606,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,9,7,2026-12-04 16:02:02
+03162,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,7,2026-12-04 16:02:02
+08158,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,9,7,2026-12-04 16:02:02
+09725,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,9,7,2026-12-04 16:02:02
+12455,Santiago de Compostela-Daniel Castelao,Vigo-Guixar,REGIONAL,9,7,2026-12-04 16:02:02
+01460,Cartagena,València-Estació del Nord,INTERCITY,8,7,2026-12-04 16:02:02
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,8,7,2026-12-04 16:02:02
+05178,Valladolid-Campo Grande,Alicante/Alacant-Terminal,AVLO,8,7,2026-12-04 16:02:02
+14022,Tortosa,València-Estació del Nord,REGIONAL,8,7,2026-12-04 16:02:02
+17026,Mérida,Madrid-Atocha Cercanías,REGIONAL,8,7,2026-12-04 16:02:02
+14022,Tortosa,València-Estació del Nord,REGIONAL,8,7,2026-12-04 16:02:02
+04969,Madrid-Chamartín-Clara Campoamor,Salamanca,INTERCITY,7,7,2026-12-04 16:02:02
+05951,Castelló de la Plana,Madrid-Puerta de Atocha-Almudena Grandes,AVE,7,7,2026-12-04 16:02:02
+09742,Lyon Part Dieu,Barcelona-Sants,AVE,7,7,2026-12-04 16:02:02
+14518,Murcia del Carmen,Cartagena,REGIONAL,7,7,2026-12-04 16:02:02
+01162,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,6,7,2026-12-04 16:02:02
+02149,Málaga María Zambrano,Madrid-Puerta de Atocha-Almudena Grandes,AVLO,6,7,2026-12-04 16:02:02
+04345,Madrid-Chamartín-Clara Campoamor,A Coruña,AVE,6,7,2026-12-04 16:02:02
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,6,7,2026-12-04 16:02:02
+13010,Sevilla-Santa Justa,Cádiz,REGIONAL,6,7,2026-12-04 16:02:02
+17012,Madrid-Atocha Cercanías,Mérida,REGIONAL,6,7,2026-12-04 16:02:02
+18214,León,Palencia,REGIONAL,6,7,2026-12-04 16:02:02
+18770,Ciudad Real,Badajoz,REGIONAL,6,7,2026-12-04 16:02:02
+71832,Oviedo,Ferrol,REGIONAL,6,7,2026-12-04 16:02:02
+03305,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,5,7,2026-12-04 16:02:02
+05742,Madrid-Puerta de Atocha-Almudena Grandes,Murcia del Carmen,AVE,5,7,2026-12-04 16:02:02
+08744,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,5,7,2026-12-04 16:02:02
+13032,Córdoba-Julio Anguita,Cádiz,REGIONAL,5,7,2026-12-04 16:02:02
+13011,Cádiz,Jaén,REGIONAL,5,7,2026-12-04 16:02:02
+18218,Palencia,Medina del Campo,REGIONAL,5,7,2026-12-04 16:02:02
+05140,Madrid-Chamartín-Clara Campoamor,València-Joaquín Sorolla,AVE,4,7,2026-12-04 16:02:02
+08155,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,4,7,2026-12-04 16:02:02
+09153,A Coruña,Vigo Urzaiz,REGIONAL,4,7,2026-12-04 16:02:02
+18029,Miranda de Ebro,Zaragoza-Miraflores,REGIONAL,4,7,2026-12-04 16:02:02
+18073,Zaragoza-Miraflores,Logroño,REGIONAL,4,7,2026-12-04 16:02:02
+18127,Barcelona Estació de França,Tortosa,REGIONAL,4,7,2026-12-04 16:02:02
+09142,Vigo Urzaiz,A Coruña,REGIONAL,4,7,2026-12-04 16:02:02
+71852,Santander,Oviedo,REGIONAL,4,7,2026-12-04 16:02:02
+04334,A Coruña,Madrid-Chamartín-Clara Campoamor,AVLO,3,7,2026-12-04 16:02:02
+05152,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,3,7,2026-12-04 16:02:02
+05863,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,3,7,2026-12-04 16:02:02
+08152,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,3,7,2026-12-04 16:02:02
+15510,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,3,7,2026-12-04 16:02:02
+17902,Madrid-Atocha Cercanías,Sevilla-Santa Justa,REGIONAL,3,7,2026-12-04 16:02:02
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,3,7,2026-12-04 16:02:02
+14477,Alicante/Alacant-Terminal,Villena,REGIONAL,3,7,2026-12-04 16:02:02
+13942,Granada,Almería,REGIONAL,3,7,2026-12-04 16:02:02
+03151,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,2,7,2026-12-04 16:02:02
+08159,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,2,7,2026-12-04 16:02:02
+09351,A Coruña,Ourense,AVANT,2,7,2026-12-04 16:02:02
+12538,Vigo-Guixar,A Coruña,REGIONAL,2,7,2026-12-04 16:02:02
+12600,Ponferrada,León,REGIONAL,2,7,2026-12-04 16:02:02
+13015,Cádiz,Córdoba-Julio Anguita,REGIONAL,2,7,2026-12-04 16:02:02
+14003,València-Estació del Nord,Alicante/Alacant-Terminal,REGIONAL,2,7,2026-12-04 16:02:02
+15657,Binéfar,Zaragoza Delicias,REGIONAL,2,7,2026-12-04 16:02:02
+18076,Logroño,Zaragoza-Miraflores,REGIONAL,2,7,2026-12-04 16:02:02
+18004,Valladolid-Campo Grande,Madrid-Príncipe Pío,REGIONAL,2,7,2026-12-04 16:02:02
+71813,Ferrol,Oviedo,REGIONAL,2,7,2026-12-04 16:02:02
+71876,Bilbao la Concordia,Feve-León,REGIONAL,2,7,2026-12-04 16:02:02
+04151,Madrid-Chamartín-Clara Campoamor,Gijón-Sanz Crespo,AVE,1,7,2026-12-04 16:02:02
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,1,7,2026-12-04 16:02:02
+15700,Barcelona-Sants,Girona,REGIONAL,1,7,2026-12-04 16:02:02
+15014,Reus,Barcelona Estació de França,REGIONAL,1,7,2026-12-04 16:02:02
+17221,Ávila,Valladolid-Campo Grande,REGIONAL,1,7,2026-12-04 16:02:02
+18021,Zaragoza-Miraflores,Miranda de Ebro,REGIONAL,1,7,2026-12-04 16:02:02
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,0,7,2026-12-04 16:02:02
+04325,Madrid-Chamartín-Clara Campoamor,Lugo,INTERCITY,0,7,2026-12-04 16:02:02
+00609,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,0,7,2026-12-04 16:02:02
+01371,Barcelona-Sants,Alicante/Alacant-Terminal,INTERCITY,0,7,2026-12-04 16:02:02
+03161,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,7,2026-12-04 16:02:02
+05143,Alicante/Alacant-Terminal,Madrid-Chamartín-Clara Campoamor,AVE,0,7,2026-12-04 16:02:02
+05155,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVLO,0,7,2026-12-04 16:02:02
+09550,Ourense,A Coruña,AVANT,0,7,2026-12-04 16:02:02
+13043,Huelva,Sevilla-Santa Justa,REGIONAL,0,7,2026-12-04 16:02:02
+13052,Sevilla-Santa Justa,Osuna,REGIONAL,0,7,2026-12-04 16:02:02
+13907,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,0,7,2026-12-04 16:02:02
+15609,Cervera,Lleida-Pirineus,REGIONAL,0,7,2026-12-04 16:02:02
+15866,Portbou,Barcelona-Sants,REGIONAL,0,7,2026-12-04 16:02:02
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,0,7,2026-12-04 16:02:02
+18006,León,Madrid-Príncipe Pío,REGIONAL,0,7,2026-12-04 16:02:02
+14302,València-Estació del Nord,Tortosa,REGIONAL,0,7,2026-12-04 16:02:02
+15626,Lleida-Pirineus,Manresa,REGIONAL,0,7,2026-12-04 16:02:02
+71891,Feve-León,Bilbao la Concordia,REGIONAL,0,7,2026-12-04 16:02:02
+03150,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,0,7,2026-12-04 16:02:02
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,0,7,2026-12-04 16:02:02
+05170,León,València-Joaquín Sorolla,AVE,0,7,2026-12-04 16:02:02
+18777,Badajoz,Ciudad Real,REGIONAL,0,7,2026-12-04 16:02:02
+03143,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,7,2026-12-04 16:02:02
+12608,Vigo-Guixar,Ponferrada,REGIONAL,0,7,2026-12-04 16:02:02
+05142,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,0,7,2026-12-04 16:02:02
+12100,Gijón-Sanz Crespo,Valladolid-Campo Grande,REGIONAL,0,7,2026-12-04 16:02:02
+05843,Murcia del Carmen,Madrid-Chamartín-Clara Campoamor,AVE,0,7,2026-12-04 16:02:02
+03141,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,7,2026-12-04 16:02:02
+17907,Sevilla-Santa Justa,Madrid-Atocha Cercanías,REGIONAL,0,7,2026-12-04 16:02:02
+14401,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,0,7,2026-12-04 16:02:02
+14202,Cartagena,València-Estació del Nord,REGIONAL,0,7,2026-12-04 16:02:02
+18777,Badajoz,Ciudad Real,REGIONAL,145,8,2026-12-07 21:03:38
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,64,8,2026-12-07 21:03:38
+01463,València-Estació del Nord,Cartagena,INTERCITY,61,8,2026-12-07 21:03:38
+00460,València-Estació del Nord,Barcelona-Sants,INTERCITY,59,8,2026-12-07 21:03:38
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,56,8,2026-12-07 21:03:38
+71832,Oviedo,Ferrol,REGIONAL,50,8,2026-12-07 21:03:38
+71813,Ferrol,Oviedo,REGIONAL,48,8,2026-12-07 21:03:38
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,47,8,2026-12-07 21:03:38
+13908,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,45,8,2026-12-07 21:03:38
+13909,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,39,8,2026-12-07 21:03:38
+12607,Ponferrada,Vigo-Guixar,REGIONAL,38,8,2026-12-07 21:03:38
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,37,8,2026-12-07 21:03:38
+00757,Madrid-Puerta de Atocha-Almudena Grandes,Logroño,INTERCITY,35,8,2026-12-07 21:03:38
+18132,Tortosa,Barcelona Estació de França,REGIONAL,35,8,2026-12-07 21:03:38
+18096,València-Estació del Nord,Barcelona Estació de França,REGIONAL,33,8,2026-12-07 21:03:38
+05181,València-Joaquín Sorolla,Madrid-Chamartín-Clara Campoamor,AVE,28,8,2026-12-07 21:03:38
+08203,Toledo,Madrid-Puerta de Atocha-Almudena Grandes,AVANT,27,8,2026-12-07 21:03:38
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,25,8,2026-12-07 21:03:38
+03192,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,25,8,2026-12-07 21:03:38
+14304,Tortosa,València-Estació del Nord,REGIONAL,23,8,2026-12-07 21:03:38
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,22,8,2026-12-07 21:03:38
+00801,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,21,8,2026-12-07 21:03:38
+18055,Barcelona Estació de França,Tortosa,REGIONAL,21,8,2026-12-07 21:03:38
+13017,Cádiz,Jaén,REGIONAL,20,8,2026-12-07 21:03:38
+18037,Jaén,Madrid-Chamartín-Clara Campoamor,REGIONAL,20,8,2026-12-07 21:03:38
+13394,Sevilla-Santa Justa,Cádiz,REGIONAL,18,8,2026-12-07 21:03:38
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,18,8,2026-12-07 21:03:38
+08505,Granada,Sevilla-Santa Justa,AVANT,17,8,2026-12-07 21:03:38
+15046,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,17,8,2026-12-07 21:03:38
+71876,Bilbao la Concordia,Feve-León,REGIONAL,17,8,2026-12-07 21:03:38
+12642,A Coruña,Monforte de Lemos,REGIONAL,16,8,2026-12-07 21:03:38
+15882,Portbou,Barcelona-Sants,REGIONAL,15,8,2026-12-07 21:03:38
+01201,Barcelona-Sants,València-Estació del Nord,AVE,14,8,2026-12-07 21:03:38
+04384,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,13,8,2026-12-07 21:03:38
+18036,Madrid-Chamartín-Clara Campoamor,Jaén,REGIONAL,13,8,2026-12-07 21:03:38
+15019,Barcelona Estació de França,Reus,REGIONAL,12,8,2026-12-07 21:03:38
+17200,Valladolid-Campo Grande,Ávila,REGIONAL,12,8,2026-12-07 21:03:38
+03310,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,11,8,2026-12-07 21:03:38
+14209,Alicante/Alacant-Terminal,València-Estació del Nord,REGIONAL,11,8,2026-12-07 21:03:38
+15022,Reus,Barcelona Estació de França,REGIONAL,11,8,2026-12-07 21:03:38
+18083,Villena,Ciudad Real,REGIONAL,11,8,2026-12-07 21:03:38
+71891,Feve-León,Bilbao la Concordia,REGIONAL,11,8,2026-12-07 21:03:38
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,10,8,2026-12-07 21:03:38
+03182,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,10,8,2026-12-07 21:03:38
+04975,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVLO,10,8,2026-12-07 21:03:38
+15788,Figueres,Barcelona-Sants,REGIONAL,10,8,2026-12-07 21:03:38
+71823,Oviedo,Llanes,REGIONAL,10,8,2026-12-07 21:03:38
+03173,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,9,8,2026-12-07 21:03:38
+03180,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,8,2026-12-07 21:03:38
+13073,Jaén,Cádiz,REGIONAL,9,8,2026-12-07 21:03:38
+15629,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,9,8,2026-12-07 21:03:38
+05792,Burgos-Rosa Manzano,Murcia del Carmen,AVE,8,8,2026-12-07 21:03:38
+13223,Palma del Río,Alcolea de Córdoba,REGIONAL,8,8,2026-12-07 21:03:38
+15628,Lleida-Pirineus,Terrassa Estació del Nord,REGIONAL,8,8,2026-12-07 21:03:38
+03191,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,7,8,2026-12-07 21:03:38
+00297,Badajoz,Madrid-Chamartín-Clara Campoamor,INTERCITY,7,8,2026-12-07 21:03:38
+15653,Canfranc,Zaragoza Delicias,REGIONAL,7,8,2026-12-07 21:03:38
+13019,Cádiz,Sevilla-Santa Justa,REGIONAL,7,8,2026-12-07 21:03:38
+71855,Santander,Bilbao la Concordia,REGIONAL,7,8,2026-12-07 21:03:38
+00610,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,6,8,2026-12-07 21:03:38
+08206,Barcelona-Sants,Lleida-Pirineus,AVANT,6,8,2026-12-07 21:03:38
+18005,Madrid-Príncipe Pío,León,REGIONAL,6,8,2026-12-07 21:03:38
+18077,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,6,8,2026-12-07 21:03:38
+15736,Barcelona-Sants,Figueres,REGIONAL,6,8,2026-12-07 21:03:38
+03183,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,5,8,2026-12-07 21:03:38
+09201,A Coruña,Ourense,AVANT,5,8,2026-12-07 21:03:38
+13031,Cádiz,Córdoba-Julio Anguita,REGIONAL,5,8,2026-12-07 21:03:38
+18134,Tortosa,Barcelona Estació de França,REGIONAL,5,8,2026-12-07 21:03:38
+18909,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,5,8,2026-12-07 21:03:38
+18908,Salamanca,Madrid-Príncipe Pío,REGIONAL,5,8,2026-12-07 21:03:38
+15886,Portbou,Barcelona-Sants,REGIONAL,5,8,2026-12-07 21:03:38
+71874,Bilbao la Concordia,Santander,REGIONAL,5,8,2026-12-07 21:03:38
+05382,Madrid-Chamartín-Clara Campoamor,Alicante/Alacant-Terminal,AVE,4,8,2026-12-07 21:03:38
+05990,Madrid-Puerta de Atocha-Almudena Grandes,Castelló de la Plana,AVE,4,8,2026-12-07 21:03:38
+08195,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,4,8,2026-12-07 21:03:38
+08208,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,4,8,2026-12-07 21:03:38
+00632,Zaragoza Delicias,Salamanca,INTERCITY,4,8,2026-12-07 21:03:38
+13021,Cádiz,Sevilla-Santa Justa,REGIONAL,4,8,2026-12-07 21:03:38
+14407,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,4,8,2026-12-07 21:03:38
+15055,Barcelona Estació de França,La Plana-Picamoixons,REGIONAL,4,8,2026-12-07 21:03:38
+16004,Irun,Miranda de Ebro,REGIONAL,4,8,2026-12-07 21:03:38
+16017,Pamplona/Iruña,Miranda de Ebro,REGIONAL,4,8,2026-12-07 21:03:38
+18042,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,4,8,2026-12-07 21:03:38
+03309,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,3,8,2026-12-07 21:03:38
+04193,Madrid-Chamartín-Clara Campoamor,Santander,INTERCITY,3,8,2026-12-07 21:03:38
+18007,Madrid-Príncipe Pío,Palencia,REGIONAL,3,8,2026-12-07 21:03:38
+71803,Ferrol,Ribadeo,REGIONAL,3,8,2026-12-07 21:03:38
+05903,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,8,2026-12-07 21:03:38
+08395,Sevilla-Santa Justa,Granada,AVANT,2,8,2026-12-07 21:03:38
+12459,Santiago de Compostela-Daniel Castelao,Vigo-Guixar,REGIONAL,2,8,2026-12-07 21:03:38
+13035,Jaén,Cádiz,REGIONAL,2,8,2026-12-07 21:03:38
+13910,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,2,8,2026-12-07 21:03:38
+17139,Madrid-Atocha Cercanías,Segovia,REGIONAL,2,8,2026-12-07 21:03:38
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,2,8,2026-12-07 21:03:38
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,2,8,2026-12-07 21:03:38
+18330,Alcázar de San Juan,Badajoz,REGIONAL,2,8,2026-12-07 21:03:38
+05200,León,València-Joaquín Sorolla,AVE,1,8,2026-12-07 21:03:38
+12441,A Coruña,Vigo-Guixar,REGIONAL,1,8,2026-12-07 21:03:38
+12590,Vilagarcía de Arousa,Santiago de Compostela-Daniel Castelao,REGIONAL,1,8,2026-12-07 21:03:38
+12554,Vigo-Guixar,A Coruña,REGIONAL,1,8,2026-12-07 21:03:38
+17803,Badajoz,Cabeza del Buey,REGIONAL,1,8,2026-12-07 21:03:38
+18065,Madrid-Príncipe Pío,Altsasu,REGIONAL,1,8,2026-12-07 21:03:38
+12646,Ourense,A Coruña,REGIONAL,1,8,2026-12-07 21:03:38
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,0,8,2026-12-07 21:03:38
+03201,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,0,8,2026-12-07 21:03:38
+04170,Avilés,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,8,2026-12-07 21:03:38
+04190,Gijón-Sanz Crespo,Madrid-Chamartín-Clara Campoamor,AVLO,0,8,2026-12-07 21:03:38
+05171,València-Joaquín Sorolla,Burgos-Rosa Manzano,AVE,0,8,2026-12-07 21:03:38
+08209,Madrid-Chamartín-Clara Campoamor,Valladolid-Campo Grande,AVANT,0,8,2026-12-07 21:03:38
+04267,Madrid-Chamartín-Clara Campoamor,Bilbao-Intermod. Abando Indalecio Prieto,INTERCITY,0,8,2026-12-07 21:03:38
+12687,Ferrol,A Coruña,REGIONAL,0,8,2026-12-07 21:03:38
+16025,Miranda de Ebro,Altsasu,REGIONAL,0,8,2026-12-07 21:03:38
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,8,2026-12-07 21:03:38
+18312,Salamanca,Valladolid-Campo Grande,REGIONAL,0,8,2026-12-07 21:03:38
+15035,Barcelona Estació de França,Caspe,REGIONAL,0,8,2026-12-07 21:03:38
+14016,València-Estació del Nord,Tortosa,REGIONAL,0,8,2026-12-07 21:03:38
+15610,Lleida-Pirineus,Cervera,REGIONAL,0,8,2026-12-07 21:03:38
+08855,Málaga María Zambrano,Granada,AVANT,0,8,2026-12-07 21:03:38
+04167,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,0,8,2026-12-07 21:03:38
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,8,2026-12-07 21:03:38
+14521,Cartagena,Murcia del Carmen,REGIONAL,0,8,2026-12-07 21:03:38
+17052,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,0,8,2026-12-07 21:03:38
+18079,Zaragoza-Miraflores,Castejón de Ebro,REGIONAL,0,8,2026-12-07 21:03:38
+18135,Barcelona Estació de França,Tortosa,REGIONAL,0,8,2026-12-07 21:03:38
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,0,8,2026-12-07 21:03:38
+13095,Sevilla-Santa Justa,Huelva,REGIONAL,0,8,2026-12-07 21:03:38
+03181,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,8,2026-12-07 21:03:38
+08212,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,8,2026-12-07 21:03:38
+08704,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,0,8,2026-12-07 21:03:38
+15308,Zaragoza Delicias,Móra la Nova,REGIONAL,0,8,2026-12-07 21:03:38
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,0,8,2026-12-07 21:03:38
+05183,Alicante/Alacant-Terminal,León,AVE,0,8,2026-12-07 21:03:38
+15039,Barcelona Estació de França,Móra la Nova,REGIONAL,0,8,2026-12-07 21:03:38
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,0,8,2026-12-07 21:03:38
+18078,Logroño,Zaragoza-Miraflores,REGIONAL,0,8,2026-12-07 21:03:38
+03393,Madrid-Puerta de Atocha-Almudena Grandes,Huesca,AVE,0,8,2026-12-07 21:03:38
+13911,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,0,8,2026-12-07 21:03:38
+13957,Almería,Granada,REGIONAL,0,8,2026-12-07 21:03:38
+18777,Badajoz,Ciudad Real,REGIONAL,145,9,2026-12-07 21:06:51
+00694,Córdoba-Julio Anguita,Barcelona-Sants,INTERCITY,64,9,2026-12-07 21:06:51
+01463,València-Estació del Nord,Cartagena,INTERCITY,61,9,2026-12-07 21:06:51
+00460,València-Estació del Nord,Barcelona-Sants,INTERCITY,59,9,2026-12-07 21:06:51
+01161,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,56,9,2026-12-07 21:06:51
+71832,Oviedo,Ferrol,REGIONAL,50,9,2026-12-07 21:06:51
+71813,Ferrol,Oviedo,REGIONAL,48,9,2026-12-07 21:06:51
+00622,Barcelona-Sants,Vigo Urzaiz,INTERCITY,47,9,2026-12-07 21:06:51
+13908,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,45,9,2026-12-07 21:06:51
+13909,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,39,9,2026-12-07 21:06:51
+01192,Alicante/Alacant-Terminal,Barcelona-Sants,AVE,37,9,2026-12-07 21:06:51
+18132,Tortosa,Barcelona Estació de França,REGIONAL,37,9,2026-12-07 21:06:51
+00757,Madrid-Puerta de Atocha-Almudena Grandes,Logroño,INTERCITY,35,9,2026-12-07 21:06:51
+08203,Toledo,Madrid-Puerta de Atocha-Almudena Grandes,AVANT,27,9,2026-12-07 21:06:51
+00437,Bilbao-Intermod. Abando Indalecio Prieto,Barcelona-Sants,INTERCITY,26,9,2026-12-07 21:06:51
+03192,Figueres-Vilafant,Madrid-Puerta de Atocha-Almudena Grandes,AVE,25,9,2026-12-07 21:06:51
+01181,Barcelona-Sants,Alicante/Alacant-Terminal,AVE,23,9,2026-12-07 21:06:51
+14304,Tortosa,València-Estació del Nord,REGIONAL,23,9,2026-12-07 21:06:51
+18055,Barcelona Estació de França,Tortosa,REGIONAL,22,9,2026-12-07 21:06:51
+00801,Madrid-Puerta de Atocha-Almudena Grandes,Pamplona/Iruña,INTERCITY,21,9,2026-12-07 21:06:51
+18096,València-Estació del Nord,Barcelona Estació de França,REGIONAL,21,9,2026-12-07 21:06:51
+13017,Cádiz,Jaén,REGIONAL,20,9,2026-12-07 21:06:51
+13394,Sevilla-Santa Justa,Cádiz,REGIONAL,19,9,2026-12-07 21:06:51
+18037,Jaén,Madrid-Chamartín-Clara Campoamor,REGIONAL,19,9,2026-12-07 21:06:51
+71891,Feve-León,Bilbao la Concordia,REGIONAL,19,9,2026-12-07 21:06:51
+18014,Irun,Madrid-Príncipe Pío,REGIONAL,18,9,2026-12-07 21:06:51
+08505,Granada,Sevilla-Santa Justa,AVANT,17,9,2026-12-07 21:06:51
+15046,Lleida-Pirineus,Barcelona Estació de França,REGIONAL,17,9,2026-12-07 21:06:51
+71876,Bilbao la Concordia,Feve-León,REGIONAL,17,9,2026-12-07 21:06:51
+12642,A Coruña,Monforte de Lemos,REGIONAL,15,9,2026-12-07 21:06:51
+15882,Portbou,Barcelona-Sants,REGIONAL,15,9,2026-12-07 21:06:51
+01201,Barcelona-Sants,València-Estació del Nord,AVE,14,9,2026-12-07 21:06:51
+04384,Vigo Urzaiz,Madrid-Chamartín-Clara Campoamor,AVE,13,9,2026-12-07 21:06:51
+08206,Barcelona-Sants,Lleida-Pirineus,AVANT,13,9,2026-12-07 21:06:51
+18036,Madrid-Chamartín-Clara Campoamor,Jaén,REGIONAL,13,9,2026-12-07 21:06:51
+15019,Barcelona Estació de França,Reus,REGIONAL,12,9,2026-12-07 21:06:51
+18083,Villena,Ciudad Real,REGIONAL,12,9,2026-12-07 21:06:51
+15628,Lleida-Pirineus,Terrassa Estació del Nord,REGIONAL,12,9,2026-12-07 21:06:51
+14209,Alicante/Alacant-Terminal,València-Estació del Nord,REGIONAL,11,9,2026-12-07 21:06:51
+15022,Reus,Barcelona Estació de França,REGIONAL,11,9,2026-12-07 21:06:51
+17200,Valladolid-Campo Grande,Ávila,REGIONAL,11,9,2026-12-07 21:06:51
+00621,Vigo Urzaiz,Barcelona-Sants,INTERCITY,10,9,2026-12-07 21:06:51
+03182,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,10,9,2026-12-07 21:06:51
+03310,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,10,9,2026-12-07 21:06:51
+04975,Madrid-Chamartín-Clara Campoamor,Vigo Urzaiz,AVLO,10,9,2026-12-07 21:06:51
+15788,Figueres,Barcelona-Sants,REGIONAL,10,9,2026-12-07 21:06:51
+71823,Oviedo,Llanes,REGIONAL,10,9,2026-12-07 21:06:51
+71855,Santander,Bilbao la Concordia,REGIONAL,10,9,2026-12-07 21:06:51
+03180,Barcelona-Sants,Madrid-Puerta de Atocha-Almudena Grandes,AVE,9,9,2026-12-07 21:06:51
+18005,Madrid-Príncipe Pío,León,REGIONAL,9,9,2026-12-07 21:06:51
+13073,Jaén,Cádiz,REGIONAL,9,9,2026-12-07 21:06:51
+15629,Terrassa Estació del Nord,Lleida-Pirineus,REGIONAL,9,9,2026-12-07 21:06:51
+05792,Burgos-Rosa Manzano,Murcia del Carmen,AVE,8,9,2026-12-07 21:06:51
+13223,Palma del Río,Alcolea de Córdoba,REGIONAL,8,9,2026-12-07 21:06:51
+03191,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,7,9,2026-12-07 21:06:51
+08208,Valladolid-Campo Grande,Madrid-Chamartín-Clara Campoamor,AVANT,7,9,2026-12-07 21:06:51
+15653,Canfranc,Zaragoza Delicias,REGIONAL,7,9,2026-12-07 21:06:51
+00610,Pamplona/Iruña,Madrid-Puerta de Atocha-Almudena Grandes,INTERCITY,6,9,2026-12-07 21:06:51
+00297,Badajoz,Madrid-Chamartín-Clara Campoamor,INTERCITY,6,9,2026-12-07 21:06:51
+14407,València-Estació del Nord,Albacete-Los Llanos,REGIONAL,6,9,2026-12-07 21:06:51
+13019,Cádiz,Sevilla-Santa Justa,REGIONAL,6,9,2026-12-07 21:06:51
+15736,Barcelona-Sants,Figueres,REGIONAL,6,9,2026-12-07 21:06:51
+03183,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,5,9,2026-12-07 21:06:51
+08195,Sevilla-Santa Justa,Málaga María Zambrano,AVANT,5,9,2026-12-07 21:06:51
+09201,A Coruña,Ourense,AVANT,5,9,2026-12-07 21:06:51
+13021,Cádiz,Sevilla-Santa Justa,REGIONAL,5,9,2026-12-07 21:06:51
+13031,Cádiz,Córdoba-Julio Anguita,REGIONAL,5,9,2026-12-07 21:06:51
+16004,Irun,Miranda de Ebro,REGIONAL,5,9,2026-12-07 21:06:51
+18042,Madrid-Chamartín-Clara Campoamor,Albacete-Los Llanos,REGIONAL,5,9,2026-12-07 21:06:51
+18134,Tortosa,Barcelona Estació de França,REGIONAL,5,9,2026-12-07 21:06:51
+18909,Madrid-Príncipe Pío,Salamanca-La Alamedilla,REGIONAL,5,9,2026-12-07 21:06:51
+18908,Salamanca,Madrid-Príncipe Pío,REGIONAL,5,9,2026-12-07 21:06:51
+17056,Zaragoza Delicias,Barcelona Estació de França,REGIONAL,5,9,2026-12-07 21:06:51
+15886,Portbou,Barcelona-Sants,REGIONAL,5,9,2026-12-07 21:06:51
+71874,Bilbao la Concordia,Santander,REGIONAL,8,9,2026-12-07 21:06:51
+00632,Zaragoza Delicias,Salamanca,INTERCITY,4,9,2026-12-07 21:06:51
+15055,Barcelona Estació de França,La Plana-Picamoixons,REGIONAL,4,9,2026-12-07 21:06:51
+16004,Irun,Miranda de Ebro,REGIONAL,4,9,2026-12-07 21:06:51
+16017,Pamplona/Iruña,Miranda de Ebro,REGIONAL,4,9,2026-12-07 21:06:51
+18077,Zaragoza-Miraflores,Pamplona/Iruña,REGIONAL,4,9,2026-12-07 21:06:51
+04193,Madrid-Chamartín-Clara Campoamor,Santander,INTERCITY,3,9,2026-12-07 21:06:51
+08395,Sevilla-Santa Justa,Granada,AVANT,3,9,2026-12-07 21:06:51
+13095,Sevilla-Santa Justa,Huelva,REGIONAL,3,9,2026-12-07 21:06:51
+18007,Madrid-Príncipe Pío,Palencia,REGIONAL,3,9,2026-12-07 21:06:51
+71803,Ferrol,Ribadeo,REGIONAL,3,9,2026-12-07 21:06:51
+03173,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,2,9,2026-12-07 21:06:51
+05903,Murcia del Carmen,Madrid-Puerta de Atocha-Almudena Grandes,AVE,2,9,2026-12-07 21:06:51
+13035,Jaén,Cádiz,REGIONAL,2,9,2026-12-07 21:06:51
+13910,Sevilla-Santa Justa,Málaga María Zambrano,REGIONAL,2,9,2026-12-07 21:06:51
+17139,Madrid-Atocha Cercanías,Segovia,REGIONAL,2,9,2026-12-07 21:06:51
+18779,Sevilla-Santa Justa,Plasencia,REGIONAL,2,9,2026-12-07 21:06:51
+18330,Alcázar de San Juan,Badajoz,REGIONAL,2,9,2026-12-07 21:06:51
+03309,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,1,9,2026-12-07 21:06:51
+03201,Madrid-Puerta de Atocha-Almudena Grandes,Barcelona-Sants,AVE,1,9,2026-12-07 21:06:51
+12441,A Coruña,Vigo-Guixar,REGIONAL,1,9,2026-12-07 21:06:51
+12459,Santiago de Compostela-Daniel Castelao,Vigo-Guixar,REGIONAL,1,9,2026-12-07 21:06:51
+12554,Vigo-Guixar,A Coruña,REGIONAL,1,9,2026-12-07 21:06:51
+17052,Zaragoza Delicias,Lleida-Pirineus,REGIONAL,1,9,2026-12-07 21:06:51
+18065,Madrid-Príncipe Pío,Altsasu,REGIONAL,1,9,2026-12-07 21:06:51
+18079,Zaragoza-Miraflores,Castejón de Ebro,REGIONAL,1,9,2026-12-07 21:06:51
+12646,Ourense,A Coruña,REGIONAL,1,9,2026-12-07 21:06:51
+00192,Madrid-Chamartín-Clara Campoamor,Badajoz,INTERCITY,0,9,2026-12-07 21:06:51
+04170,Avilés,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,9,2026-12-07 21:06:51
+04190,Gijón-Sanz Crespo,Madrid-Chamartín-Clara Campoamor,AVLO,0,9,2026-12-07 21:06:51
+04267,Madrid-Chamartín-Clara Campoamor,Bilbao-Intermod. Abando Indalecio Prieto,INTERCITY,0,9,2026-12-07 21:06:51
+12590,Vilagarcía de Arousa,Santiago de Compostela-Daniel Castelao,REGIONAL,0,9,2026-12-07 21:06:51
+12687,Ferrol,A Coruña,REGIONAL,0,9,2026-12-07 21:06:51
+16025,Miranda de Ebro,Altsasu,REGIONAL,0,9,2026-12-07 21:06:51
+18105,Valladolid-Campo Grande,Santander,REGIONAL,0,9,2026-12-07 21:06:51
+18135,Barcelona Estació de França,Tortosa,REGIONAL,0,9,2026-12-07 21:06:51
+18312,Salamanca,Valladolid-Campo Grande,REGIONAL,0,9,2026-12-07 21:06:51
+15035,Barcelona Estació de França,Caspe,REGIONAL,0,9,2026-12-07 21:06:51
+14016,València-Estació del Nord,Tortosa,REGIONAL,0,9,2026-12-07 21:06:51
+05200,León,València-Joaquín Sorolla,AVE,0,9,2026-12-07 21:06:51
+05171,València-Joaquín Sorolla,Burgos-Rosa Manzano,AVE,0,9,2026-12-07 21:06:51
+08855,Málaga María Zambrano,Granada,AVANT,0,9,2026-12-07 21:06:51
+04167,Madrid-Chamartín-Clara Campoamor,Irun,INTERCITY,0,9,2026-12-07 21:06:51
+14521,Cartagena,Murcia del Carmen,REGIONAL,0,9,2026-12-07 21:06:51
+17505,Barcelona Estació de França,Zaragoza Delicias,REGIONAL,0,9,2026-12-07 21:06:51
+15610,Lleida-Pirineus,Cervera,REGIONAL,0,9,2026-12-07 21:06:51
+03393,Madrid-Puerta de Atocha-Almudena Grandes,Huesca,AVE,0,9,2026-12-07 21:06:51
+04176,Irun,Madrid-Chamartín-Clara Campoamor,INTERCITY,0,9,2026-12-07 21:06:51
+17803,Badajoz,Cabeza del Buey,REGIONAL,0,9,2026-12-07 21:06:51
+03181,Madrid-Puerta de Atocha-Almudena Grandes,Figueres-Vilafant,AVE,0,9,2026-12-07 21:06:51
+08704,Málaga María Zambrano,Sevilla-Santa Justa,AVANT,0,9,2026-12-07 21:06:51
+15039,Barcelona Estació de França,Móra la Nova,REGIONAL,0,9,2026-12-07 21:06:51
+15308,Zaragoza Delicias,Móra la Nova,REGIONAL,0,9,2026-12-07 21:06:51
+05183,Alicante/Alacant-Terminal,León,AVE,0,9,2026-12-07 21:06:51
+08212,Madrid-Puerta de Atocha-Almudena Grandes,Toledo,AVANT,0,9,2026-12-07 21:06:51
+04140,Gijón-Sanz Crespo,Alicante/Alacant-Terminal,INTERCITY,0,9,2026-12-07 21:06:51
+18078,Logroño,Zaragoza-Miraflores,REGIONAL,0,9,2026-12-07 21:06:51
+04181,Alicante/Alacant-Terminal,Gijón-Sanz Crespo,INTERCITY,0,9,2026-12-07 21:06:51
+13911,Málaga María Zambrano,Sevilla-Santa Justa,REGIONAL,0,9,2026-12-07 21:06:51
